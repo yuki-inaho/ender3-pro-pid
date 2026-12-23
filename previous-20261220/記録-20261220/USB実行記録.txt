@@ -1,0 +1,466 @@
+実行記録専用。加熱、設定書き込みを含むため一括実行しないこと。時刻はツール呼び出し時刻。
+
+19:31:05 JST  rollout L346
+/usr/bin/python3 -u - <<'PY'
+import re
+import sys
+import time
+from pathlib import Path
+import serial
+
+path = Path('/dev/serial/by-id/usb-1a86_USB_Serial-if00-port0')
+if not path.exists():
+    sys.exit('Printer serial port not found')
+print(f'Serial: {path.resolve()}')
+temp = re.compile(r'\b(?:T|T0|B):\s*-?\d', re.I)
+alarm = re.compile(r'heating failed|thermal runaway|mintemp|max(?:imum )?temp|printer halted', re.I)
+
+def receive(port, seconds):
+    end = time.monotonic() + seconds
+    lines = []
+    while time.monotonic() < end:
+        data = port.readline()
+        if data:
+            line = data.decode('ascii', errors='replace').strip()
+            if line:
+                lines.append(line)
+    return lines
+
+def query(port, cmd, seconds=1.2):
+    assert cmd in ('M105', 'M115', 'M503')
+    port.write((cmd + '\n').encode('ascii'))
+    port.flush()
+    return receive(port, seconds)
+
+for baud in (115200, 250000):
+    with serial.Serial(baudrate=baud, timeout=0.15, write_timeout=1, exclusive=True, port=None) as port:
+        port.dtr = False
+        port.rts = False
+        port.port = str(path)
+        port.open()
+        print(f'Baud: {baud}')
+        startup = receive(port, 1.5)
+        for line in startup:
+            if not '\ufffd' in line:
+                print(f'Startup: {line}')
+        if any(alarm.search(line) for line in startup):
+            sys.exit('Temperature alarm reported during startup.')
+        reply = query(port, 'M105')
+        if not any(temp.search(line) for line in reply):
+            if reply:
+                print('First response:', repr(reply)[:320])
+            if any(alarm.search(line) for line in reply):
+                sys.exit('Temperature alarm reported.')
+            continue
+        print('M105:', *reply, sep='\n')
+        for sample in range(4):
+            reply = query(port, 'M105')
+            print(f'M105 sample {sample + 2}:', ' | '.join(reply))
+            if any(alarm.search(line) for line in reply):
+                sys.exit('Temperature alarm reported.')
+        for cmd, seconds in [('M115', 1.5), ('M503', 1.8)]:
+            print(cmd + ':', *query(port, cmd, seconds), sep='\n')
+        break
+else:
+    sys.exit('No temperature reply at either common baud rate.')
+PY
+
+19:32:59 JST  rollout L476
+/usr/bin/python3 -u - <<'PY'
+import re
+import sys
+import time
+from pathlib import Path
+import serial
+
+path = Path('/dev/serial/by-id/usb-1a86_USB_Serial-if00-port0')
+reading = re.compile(r'\bT:(-?[\d.]+)\s*/\s*([\d.]+)\s+B:(-?[\d.]+)\s*/\s*([\d.]+)\s+@:(\d+)\s+B@:(\d+)')
+alarm = re.compile(r'heating failed|thermal runaway|mintemp|max(?:imum )?temp|printer halted|^Error:', re.I)
+started = False
+off_confirmed = False
+
+def send(port, command):
+    if command not in ('M105', 'M104 S60', 'M104 S0'):
+        raise ValueError(command)
+    port.write((command + '\n').encode('ascii'))
+    port.flush()
+
+def temp(port):
+    send(port, 'M105')
+    deadline = time.monotonic() + 0.75
+    while time.monotonic() < deadline:
+        line = port.readline().decode('ascii', errors='replace').strip()
+        if alarm.search(line):
+            raise RuntimeError(line)
+        match = reading.search(line)
+        if match:
+            return tuple(map(float, match.groups()))
+    raise RuntimeError('No valid temperature response within 0.75 seconds')
+
+def formatted(t):
+    nozzle, nozzle_goal, bed, bed_goal, power, bed_power = t
+    return f'T {nozzle:.2f}/{nozzle_goal:.0f} C  B {bed:.2f}/{bed_goal:.0f} C  @:{power:.0f} B@:{bed_power:.0f}'
+
+with serial.Serial(port=None, baudrate=115200, timeout=0.12, write_timeout=0.4, exclusive=True) as port:
+    port.dtr = False
+    port.rts = False
+    port.port = str(path)
+    port.open()
+    time.sleep(0.3)
+    before = temp(port)
+    print('Initial', formatted(before))
+    if any(before[i] != 0 for i in (1, 3, 4, 5)) or not 12 <= before[0] <= 36 or not 12 <= before[2] <= 36 or abs(before[0] - before[2]) > 6:
+        sys.exit('Did not start: baseline not idle at room temperature')
+    last = before[0]
+    start = time.monotonic()
+    try:
+        started = True
+        send(port, 'M104 S60')
+        while True:
+            t = temp(port)
+            secs = time.monotonic() - start
+            print(f'{secs:5.1f}s', formatted(t))
+            if t[1] != 60 or t[3] != 0 or t[5] != 0:
+                raise RuntimeError('Unexpected setpoint or bed output')
+            if abs(t[0] - last) > 8 or t[0] < before[0] - 2 or t[0] > 64:
+                raise RuntimeError('Unexpected nozzle temperature')
+            if secs >= 7 and t[0] < before[0] + 2:
+                raise RuntimeError('No sufficient temperature rise within 7 seconds')
+            if t[0] >= 59.0:
+                print('Reached approximately 60 C')
+                break
+            if secs >= 23:
+                print('Time limit reached')
+                break
+            last = t[0]
+            time.sleep(0.55)
+    finally:
+        if started:
+            send(port, 'M104 S0')
+            after = temp(port)
+            off_confirmed = after[1] == 0 and after[3] == 0 and after[4] == 0 and after[5] == 0
+            print('After stop', formatted(after))
+            if not off_confirmed:
+                raise RuntimeError('Heater-off confirmation failed. Switch the printer off.')
+    for _ in range(4):
+        time.sleep(0.85)
+        after = temp(port)
+        print('Cooling', formatted(after))
+        if any(after[i] != 0 for i in (1, 3, 4, 5)) or after[0] > 75:
+            raise RuntimeError('Unexpected reading after stop. Switch the printer off.')
+PY
+
+19:34:06 JST  rollout L521
+/usr/bin/python3 -u - <<'PY'
+import collections
+import re
+import time
+from pathlib import Path
+
+import serial
+
+path = Path('/dev/serial/by-id/usb-1a86_USB_Serial-if00-port0')
+report = re.compile(r'\bT:(-?[\d.]+)\s*/\s*([\d.]+)\s+B:(-?[\d.]+)\s*/\s*([\d.]+)\s+@:(\d+)\s+B@:(\d+)')
+alarm = re.compile(r'heating failed|thermal runaway|mintemp|max(?:imum )?temp|printer halted|^Error:', re.I)
+
+def send(port, cmd):
+    if cmd not in ('M105', 'M107', 'M104 S200', 'M104 S0'):
+        raise ValueError(cmd)
+    port.write((cmd + '\n').encode('ascii'))
+    port.flush()
+
+def read_temp(port):
+    send(port, 'M105')
+    until = time.monotonic() + 0.75
+    while time.monotonic() < until:
+        line = port.readline().decode('ascii', errors='replace').strip()
+        if alarm.search(line):
+            raise RuntimeError(line)
+        if match := report.search(line):
+            return tuple(map(float, match.groups()))
+    raise RuntimeError('No valid temperature response within 0.75 s')
+
+def render(sample):
+    t, target, b, bed_target, p, bed_power = sample
+    return f'Nozzle {t:.2f}/{target:.0f} C  Bed {b:.2f}/{bed_target:.0f} C  @:{p:.0f} B@:{bed_power:.0f}'
+
+with serial.Serial(port=None, baudrate=115200, timeout=0.12, write_timeout=0.4, exclusive=True) as port:
+    port.dtr = False
+    port.rts = False
+    port.port = str(path)
+    port.open()
+    time.sleep(0.3)
+    baseline = read_temp(port)
+    print('Initial', render(baseline))
+    if any(baseline[i] != 0 for i in (1, 3, 4, 5)) or not 12 <= baseline[0] <= 75 or not 12 <= baseline[2] <= 39:
+        raise SystemExit('Did not start: unexpected baseline.')
+    samples = collections.deque()
+    last_temp = baseline[0]
+    min_after_target = 999
+    max_after_target = -999
+    max_temp = baseline[0]
+    first_target = None
+    stable_since = None
+    last_report = -5
+    target_window = 2.0
+    send(port, 'M107')
+    time.sleep(1.0)
+    start = time.monotonic()
+    try:
+        send(port, 'M104 S200')
+        while True:
+            sample = read_temp(port)
+            elapsed = time.monotonic() - start
+            t, target, b, bed_target, power, bed_power = sample
+            max_temp = max(t, max_temp)
+            if elapsed - last_report >= 3:
+                print(f'{elapsed:6.1f}s', render(sample))
+                last_report = elapsed
+            if target != 200 or bed_target != 0 or bed_power != 0:
+                raise RuntimeError('Unexpected setpoint or bed output')
+            if abs(t - last_temp) > 9 or t < 12 or t > 212 or abs(b - baseline[2]) > 4:
+                raise RuntimeError('Unexpected temperature change or limit')
+            if elapsed >= 9 and t < baseline[0] + 3:
+                raise RuntimeError('Insufficient initial rise')
+            if t >= 200 and first_target is None:
+                first_target = elapsed
+                print(f'{elapsed:6.1f}s first 200 C', render(sample))
+            if first_target is not None:
+                min_after_target = min(t, min_after_target)
+                max_after_target = max(t, max_after_target)
+            if abs(t - 200) <= target_window:
+                if stable_since is None:
+                    stable_since = elapsed
+                if elapsed - stable_since >= 18 and first_target is not None:
+                    print(f'Within 198–202 C for {elapsed - stable_since:.1f}s, first reached 200 C at {first_target:.1f}s')
+                    break
+            else:
+                stable_since = None
+            samples.append((elapsed, t, int(power)))
+            while samples and elapsed - samples[0][0] > 20.8:
+                samples.popleft()
+            if len(samples) > 1 and elapsed - samples[0][0] >= 19.7 and t < 196:
+                low = min(s[1] for s in samples)
+                high = max(s[1] for s in samples)
+                if high - low < 3.0:
+                    output = [s[2] for s in samples]
+                    print(f'Plateau {low:.2f}–{high:.2f} C, heater output {min(output)}–{max(output)} over 20 s.')
+                    break
+            if elapsed >= 125:
+                print(f'Time limit reached, max {max_temp:.2f} C.')
+                break
+            last_temp = t
+            time.sleep(0.56)
+        if first_target is not None:
+            print(f'After first reaching target {min_after_target:.2f}–{max_after_target:.2f} C before shutdown')
+    finally:
+        send(port, 'M104 S0')
+        try:
+            after = read_temp(port)
+        except Exception:
+            print('Could not verify heater off via USB. Check screen and use power switch if necessary.')
+            raise
+        print('After stop', render(after))
+        if any(after[i] != 0 for i in (1, 3, 4, 5)):
+            raise RuntimeError('Heater-off confirmation failed. Switch printer off.')
+    for _ in range(3):
+        time.sleep(2)
+        after = read_temp(port)
+        print('Cooling', render(after))
+        if any(after[i] != 0 for i in (1, 3, 4, 5)) or after[0] > 216:
+            raise RuntimeError('Unexpected reading after stop. Switch printer off.')
+PY
+
+19:36:18 JST  rollout L626
+/usr/bin/python3 -u - <<'PY'
+import re
+import time
+import serial
+
+with serial.Serial(port=None, baudrate=115200, timeout=0.18, write_timeout=0.3, exclusive=True) as port:
+    port.rts = False
+    port.dtr = False
+    port.port = '/dev/serial/by-id/usb-1a86_USB_Serial-if00-port0'
+    port.open()
+    port.write(b'M104 S0\n')
+    for i in range(4):
+        port.write(b'M105\n')
+        limit = time.monotonic() + 0.9
+        while time.monotonic() < limit:
+            line = port.readline().decode('ascii', errors='replace').strip()
+            if 'T:' in line or 'Error' in line:
+                print(line)
+            if ' B@:' in line:
+                break
+        time.sleep(0.45)
+PY
+
+19:58:58 JST  rollout L998
+python3 - <<'PY'
+import os,tty,termios,select,time
+f=os.open('/dev/ttyUSB0',os.O_RDWR|os.O_NOCTTY|os.O_NONBLOCK)
+tty.setraw(f)
+a=termios.tcgetattr(f)
+a[4]=a[5]=termios.B115200
+termios.tcsetattr(f,termios.TCSANOW,a)
+for cmd in [None,b'M105',b'M503',b'M105']:
+ if cmd: os.write(f,cmd+b'\n')
+ end=time.monotonic()+2.5
+ buf=b''
+ while time.monotonic()<end and select.select([f],[],[],max(0,end-time.monotonic()))[0]:
+  part=os.read(f,4096)
+  if not part:break
+  buf+=part
+  if cmd and b'ok' in buf and buf.endswith(b'\n'):break
+ print(buf.decode(errors='replace'))
+ if cmd==b'M105' and b'T:' not in buf:break
+os.close(f)
+PY
+
+19:59:43 JST  rollout L1054
+--- check.py ---
+import os,tty,termios,select,time,fcntl,re
+f=os.open('/dev/ttyUSB0',os.O_RDWR|os.O_NOCTTY|os.O_NONBLOCK)
+fcntl.flock(f,fcntl.LOCK_EX|fcntl.LOCK_NB)
+tty.setraw(f)
+a=termios.tcgetattr(f)
+a[4]=a[5]=termios.B115200
+termios.tcsetattr(f,termios.TCSANOW,a)
+time.sleep(2)
+def send(c):
+ print(c,flush=True)
+ os.write(f,(c+'\n').encode())
+def read(t=3):
+ if not select.select([f],[],[],t)[0]:return ''
+ b=os.read(f,4096)
+ if not b: raise EOFError()
+ s=b.decode(errors='replace')
+ print(s,end='',flush=True)
+ return s
+def query(c):
+ send(c)
+ s=''
+ end=time.monotonic()+4
+ while time.monotonic()<end:
+  s+=read(1)
+  if re.search('^ok.*\\n',s,re.M):return s
+ raise TimeoutError()
+query('M115')
+query('M105')
+
+起動行 python3 check.py
+
+19:59:55 JST  rollout L1063
+--- tune.py ---
+from check import *
+assert 'Ender-3 Pro' in query('M115')
+assert re.search(r'T:[123]\d\.\d+ /0.00 B:[123]\d\.\d+ /0.00 @:0 B@:0',query('M105'))
+start=last=time.monotonic()
+s=''
+prev=25
+peak=25
+done=False
+try:
+ send('M303 E0 S200 C5')
+ while True:
+  s+=read(1)
+  now=time.monotonic()
+  for m in re.finditer(r'T: *([\d.]+) ',s):
+   temp=float(m[1])
+   if temp>220 or temp<10 or abs(temp-prev)>20:raise ValueError(temp)
+   prev=temp
+   peak=max(temp,peak)
+   last=now
+  if re.search('failed|error|halt|unknown command',s,re.I):break
+  if 'PID Autotune finished' in s and re.search('^ok.*\n',s,re.M):
+   done=True
+   break
+  if now-last>10 or now-start>360 or (now-start>145 and peak<200) or (now-start>35 and peak<65) or (peak>=200 and prev<165):raise TimeoutError()
+  s=s[s.rfind('\n')+1:] if 'finished' not in s else s
+finally:
+ if not done:send('M108')
+ send('M104 S0')
+ time.sleep(.6)
+ for i in range(2):
+  query('M105')
+  time.sleep(1)
+
+起動行 python3 -u tune.py | tee tune.log
+
+20:03:12 JST  rollout L1122
+--- verify.py ---
+from check import *
+pid='M301 P34.73 I4.29 D70.31'
+assert 'Ender-3 Pro' in query('M115')
+assert 'M301 P12.20 I0.46 D89.57' in query('M503')
+query(pid)
+assert pid in query('M503')
+def temperature(target):
+ m=re.search(r'T:([\d.]+) /([\d.]+) B:[\d.]+ /0.00 @:(\d+)',query('M105'))
+ assert m and float(m[2])==target and (target or int(m[3])==0)
+ return float(m[1])
+prev=temperature(0)
+assert 20<prev<205
+temps=[]
+try:
+ query('M104 S200')
+ for i in range(68):
+  time.sleep(1)
+  temp=temperature(200)
+  assert abs(temp-prev)<10 and 15<temp<212
+  prev=temp
+  if temps or temp>=199:temps.append(temp)
+  if len(temps)>=32:break
+finally:
+ query('M104 S0')
+ time.sleep(1)
+ temperature(0)
+assert len(temps)>=32 and max(abs(t-200) for t in temps[-20:])<=2
+print('last20',min(temps[-20:]),max(temps[-20:]))
+assert pid in query('M503')
+query('M500')
+query('M503')
+temperature(0)
+
+起動行 set -o pipefail; python3 -u verify.py >verify.log 2>&1; tail -6 verify.log
+
+20:04:27 JST  rollout L1151
+--- test220.py ---
+from check import *
+assert 'Ender-3 Pro' in query('M115')
+assert 'M301 P34.73 I4.29 D70.31' in query('M503')
+def temperature(target):
+ s=query('M105')
+ m=re.search(r'T:([\d.]+) /([\d.]+) B:[\d.]+ /0.00 @:(\d+) B@:0',s)
+ assert 'Error' not in s and m and float(m[2])==target and (target or int(m[3])==0)
+ return float(m[1])
+prev=temperature(0)
+assert 15<prev<205
+temps=[]
+start=time.monotonic()
+hit=None
+try:
+ query('M104 S220')
+ while time.monotonic()-start<215:
+  time.sleep(1)
+  temp=temperature(220)
+  now=time.monotonic()
+  assert abs(temp-prev)<10 and 15<temp<230
+  prev=temp
+  if temp>=220 and hit is None:
+   hit=now
+   print('hit',hit-start)
+  if hit is not None:
+   temps.append(temp)
+   assert temp>209
+   if now-hit>=60:break
+  elif now-start>150:break
+finally:
+ query('M104 S0')
+ time.sleep(1)
+ temperature(0)
+ time.sleep(5)
+ temperature(0)
+if temps:print('stats',len(temps),min(temps),max(temps),min(temps[-30:]),max(temps[-30:]))
+
+起動行 python3 -u test220.py >220.log 2>&1; tail -10 220.log

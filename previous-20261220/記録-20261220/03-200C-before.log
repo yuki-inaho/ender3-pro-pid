@@ -1,0 +1,76 @@
+19:34:07 JST  rollout L523
+Initial Nozzle 46.32/0 C  Bed 23.75/0 C  @:0 B@:0
+
+19:34:17 JST  rollout L531
+   0.0s Nozzle 46.05/200 C  Bed 23.75/0 C  @:0 B@:0
+   3.4s Nozzle 46.86/200 C  Bed 23.75/0 C  @:127 B@:0
+   6.8s Nozzle 52.86/200 C  Bed 23.75/0 C  @:127 B@:0
+
+19:34:30 JST  rollout L542
+  10.2s Nozzle 61.13/200 C  Bed 23.75/0 C  @:127 B@:0
+  13.7s Nozzle 70.30/200 C  Bed 23.79/0 C  @:127 B@:0
+  17.1s Nozzle 79.02/200 C  Bed 23.83/0 C  @:127 B@:0
+  20.5s Nozzle 87.29/200 C  Bed 24.06/0 C  @:127 B@:0
+
+19:34:39 JST  rollout L548
+  24.0s Nozzle 95.60/200 C  Bed 24.34/0 C  @:127 B@:0
+  27.4s Nozzle 103.18/200 C  Bed 24.34/0 C  @:127 B@:0
+  30.8s Nozzle 110.41/200 C  Bed 24.37/0 C  @:127 B@:0
+
+19:34:48 JST  rollout L554
+  34.2s Nozzle 117.79/200 C  Bed 24.30/0 C  @:127 B@:0
+  37.6s Nozzle 124.37/200 C  Bed 24.37/0 C  @:127 B@:0
+
+19:34:57 JST  rollout L560
+  41.1s Nozzle 130.77/200 C  Bed 24.34/0 C  @:127 B@:0
+  44.5s Nozzle 137.14/200 C  Bed 24.37/0 C  @:127 B@:0
+  47.9s Nozzle 143.04/200 C  Bed 24.41/0 C  @:127 B@:0
+
+19:35:04 JST  rollout L566
+  51.3s Nozzle 148.64/200 C  Bed 24.37/0 C  @:127 B@:0
+  54.7s Nozzle 154.05/200 C  Bed 24.41/0 C  @:127 B@:0
+
+19:35:12 JST  rollout L572
+  58.1s Nozzle 159.54/200 C  Bed 24.49/0 C  @:127 B@:0
+  61.6s Nozzle 164.70/200 C  Bed 24.45/0 C  @:127 B@:0
+  65.0s Nozzle 169.72/200 C  Bed 24.45/0 C  @:127 B@:0
+
+19:35:20 JST  rollout L578
+  68.4s Nozzle 174.37/200 C  Bed 24.45/0 C  @:127 B@:0
+  71.8s Nozzle 178.94/200 C  Bed 24.65/0 C  @:127 B@:0
+
+19:35:27 JST  rollout L582
+  75.2s Nozzle 183.44/200 C  Bed 24.57/0 C  @:127 B@:0
+  78.7s Nozzle 187.92/200 C  Bed 24.77/0 C  @:127 B@:0
+
+19:35:34 JST  rollout L588
+  82.1s Nozzle 191.90/200 C  Bed 24.61/0 C  @:31 B@:0
+  85.5s Nozzle 193.15/200 C  Bed 24.69/0 C  @:36 B@:0
+
+19:35:41 JST  rollout L592
+  88.9s Nozzle 191.11/200 C  Bed 24.77/0 C  @:82 B@:0
+  92.3s Nozzle 190.00/200 C  Bed 24.65/0 C  @:96 B@:0
+
+19:35:48 JST  rollout L598
+  95.7s Nozzle 190.45/200 C  Bed 24.69/0 C  @:88 B@:0
+  99.1s Nozzle 191.73/200 C  Bed 24.61/0 C  @:76 B@:0
+
+19:35:57 JST  rollout L604
+ 102.6s Nozzle 192.27/200 C  Bed 24.61/0 C  @:82 B@:0
+ 106.0s Nozzle 192.76/200 C  Bed 24.69/0 C  @:87 B@:0
+
+19:36:11 JST  rollout L615
+ 109.4s Nozzle 193.64/200 C  Bed 24.49/0 C  @:84 B@:0
+ 112.8s Nozzle 194.35/200 C  Bed 24.73/0 C  @:84 B@:0
+ 116.2s Nozzle 195.00/200 C  Bed 24.69/0 C  @:85 B@:0
+ 119.7s Nozzle 195.91/200 C  Bed 24.53/0 C  @:81 B@:0
+ 123.1s Nozzle 196.36/200 C  Bed 24.65/0 C  @:85 B@:0
+
+19:36:13 JST  rollout L620
+Time limit reached, max 196.82 C.
+After stop Nozzle 196.82/0 C  Bed 24.53/0 C  @:83 B@:0
+Traceback (most recent call last):
+  File "<stdin>", line 111, in <module>
+RuntimeError: Heater-off confirmation failed. Switch printer off.
+
+exit_code=1

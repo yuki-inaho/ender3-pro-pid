@@ -1,0 +1,97 @@
+19:31:07 JST  rollout L348
+Serial: /dev/ttyUSB0
+Baud: 115200
+
+19:31:17 JST  rollout L360
+M105:
+ok T:24.34 /0.00 B:23.79 /0.00 @:0 B@:0
+M105 sample 2: ok T:24.30 /0.00 B:23.79 /0.00 @:0 B@:0
+M105 sample 3: ok T:24.30 /0.00 B:23.79 /0.00 @:0 B@:0
+M105 sample 4: ok T:24.37 /0.00 B:23.79 /0.00 @:0 B@:0
+M105 sample 5: ok T:24.34 /0.00 B:23.79 /0.00 @:0 B@:0
+M115:
+FIRMWARE_NAME:2.0.8.2 (Aug 30 2022 09:05:37) SOURCE_CODE_URL:www.creality.com PROTOCOL_VERSION:1.0 MACHINE_TYPE:Ender-3 Pro EXTRUDER_COUNT:1 UUID:<伏せ字>
+Cap:SERIAL_XON_XOFF:0
+Cap:BINARY_FILE_TRANSFER:0
+Cap:EEPROM:1
+Cap:VOLUMETRIC:1
+Cap:AUTOREPORT_POS:0
+Cap:AUTOREPORT_TEMP:1
+Cap:PROGRESS:0
+Cap:PRINT_JOB:1
+Cap:AUTOLEVEL:1
+Cap:RUNOUT:0
+Cap:Z_PROBE:1
+Cap:LEVELING_DATA:1
+Cap:BUILD_PERCENT:1
+Cap:SOFTWARE_POWER:0
+Cap:TOGGLE_LIGHTS:0
+Cap:CASE_LIGHT_BRIGHTNESS:0
+Cap:EMERGENCY_PARSER:1
+Cap:HOST_ACTION_COMMANDS:0
+Cap:PROMPT_SUPPORT:0
+Cap:SDCARD:1
+Cap:REPEAT:0
+Cap:SD_WRITE:1
+Cap:AUTOREPORT_SD_STATUS:0
+Cap:LONG_FILENAME:1
+Cap:THERMAL_PROTECTION:1
+Cap:MOTION_MODES:0
+Cap:ARCS:1
+Cap:BABYSTEPPING:1
+Cap:CHAMBER_TEMPERATURE:0
+Cap:COOLER_TEMPERATURE:0
+Cap:MEATPACK:0
+ok
+M503:
+echo:  G21    ; Units in mm (mm)
+echo:  M149 C ; Units in Celsius
+echo:; Filament settings: Disabled
+echo:  M200 S0 D1.75
+echo:; Steps per unit:
+echo: M92 X80.00 Y80.00 Z400.00 E93.00
+echo:; Maximum feedrates (units/s):
+echo:  M203 X500.00 Y500.00 Z10.00 E50.00
+echo:; Maximum Acceleration (units/s2):
+echo:  M201 X500.00 Y500.00 Z100.00 E5000.00
+echo:; Acceleration (units/s2): P<print_accel> R<retract_accel> T<travel_accel>
+echo:  M204 P500.00 R1000.00 T500.00
+echo:; Advanced: B<min_segment_time_us> S<min_feedrate> T<min_travel_feedrate> X<max_x_jerk> Y<max_y_jerk> Z<max_z_jerk> E<max_e_jerk>
+echo:  M205 B20000.00 S0.00 T0.00 X8.00 Y8.00 Z0.40 E5.00
+echo:; Home offset:
+echo:  M206 X0.00 Y0.00 Z0.00
+echo:; Auto Bed Leveling:
+echo:  M420 S0
+echo:  G29 W I0 J0 Z-1.72450
+echo:  G29 W I1 J0 Z-1.03150
+echo:  G29 W I2 J0 Z-0.30850
+echo:  G29 W I3 J0 Z0.45450
+echo:  G29 W I0 J1 Z-1.32700
+echo:  G29 W I1 J1 Z-0.71050
+echo:  G29 W I2 J1 Z0.01350
+echo:  G29 W I3 J1 Z0.73650
+echo:  G29 W I0 J2 Z-0.99200
+echo:  G29 W I1 J2 Z-0.44200
+echo:  G29 W I2 J2 Z0.24200
+echo:  G29 W I3 J2 Z0.92750
+echo:  G29 W I0 J3 Z-0.68950
+echo:  G29 W I1 J3 Z-0.17650
+echo:  G29 W I2 J3 Z0.43000
+echo:  G29 W I3 J3 Z1.09100
+echo:; Material heatup parameters:
+echo:  M145 S0 H200.00 B60.00 F255
+echo:  M145 S1 H240.00 B70.00 F255
+echo:; PID settings:
+echo:  M301 P12.20 I0.46 D89.57
+echo:  M304 P198.96 I38.80 D680.25
+echo:; Power-Loss Recovery:
+echo:  M413 S1
+echo:; Z-Probe Offset (mm):
+echo:  M851 X-43.00 Y-10.00 Z-0.75
+echo:; Filament load/unload lengths:
+echo:  M603 L0.00 U100.00
+echo:; UI Language:
+echo:  M414 S1
+ok
+
+exit_code=0
