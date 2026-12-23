@@ -1,0 +1,87 @@
+11:51:50 # info
+11:51:52 > M105
+11:51:52 < ok T:37.92 /0.00 B:41.31 /0.00 @:0 B@:0
+11:51:54 > M115
+11:51:54 < FIRMWARE_NAME:2.0.8.2 (Aug 30 2022 09:05:37) SOURCE_CODE_URL:www.creality.com PROTOCOL_VERSION:1.0 MACHINE_TYPE:Ender-3 Pro EXTRUDER_COUNT:1 UUID:<伏せ字>
+11:51:54 < Cap:SERIAL_XON_XOFF:0
+11:51:54 < Cap:BINARY_FILE_TRANSFER:0
+11:51:54 < Cap:EEPROM:1
+11:51:54 < Cap:VOLUMETRIC:1
+11:51:54 < Cap:AUTOREPORT_POS:0
+11:51:54 < Cap:AUTOREPORT_TEMP:1
+11:51:54 < Cap:PROGRESS:0
+11:51:54 < Cap:PRINT_JOB:1
+11:51:54 < Cap:AUTOLEVEL:1
+11:51:54 < Cap:RUNOUT:0
+11:51:54 < Cap:Z_PROBE:1
+11:51:54 < Cap:LEVELING_DATA:1
+11:51:54 < Cap:BUILD_PERCENT:1
+11:51:54 < Cap:SOFTWARE_POWER:0
+11:51:54 < Cap:TOGGLE_LIGHTS:0
+11:51:54 < Cap:CASE_LIGHT_BRIGHTNESS:0
+11:51:54 < Cap:EMERGENCY_PARSER:1
+11:51:54 < Cap:HOST_ACTION_COMMANDS:0
+11:51:54 < Cap:PROMPT_SUPPORT:0
+11:51:54 < Cap:SDCARD:1
+11:51:54 < Cap:REPEAT:0
+11:51:54 < Cap:SD_WRITE:1
+11:51:54 < Cap:AUTOREPORT_SD_STATUS:0
+11:51:54 < Cap:LONG_FILENAME:1
+11:51:54 < Cap:THERMAL_PROTECTION:1
+11:51:54 < Cap:MOTION_MODES:0
+11:51:54 < Cap:ARCS:1
+11:51:54 < Cap:BABYSTEPPING:1
+11:51:54 < Cap:CHAMBER_TEMPERATURE:0
+11:51:54 < Cap:COOLER_TEMPERATURE:0
+11:51:54 < Cap:MEATPACK:0
+11:51:54 < ok
+11:51:56 > M503
+11:51:56 < echo:  G21    ; Units in mm (mm)
+11:51:56 < echo:  M149 C ; Units in Celsius
+11:51:56 < echo:; Filament settings: Disabled
+11:51:56 < echo:  M200 S0 D1.75
+11:51:56 < echo:; Steps per unit:
+11:51:56 < echo: M92 X80.00 Y80.00 Z400.00 E93.00
+11:51:56 < echo:; Maximum feedrates (units/s):
+11:51:56 < echo:  M203 X500.00 Y500.00 Z5.00 E25.00
+11:51:56 < echo:; Maximum Acceleration (units/s2):
+11:51:56 < echo:  M201 X500.00 Y500.00 Z100.00 E1000.00
+11:51:56 < echo:; Acceleration (units/s2): P<print_accel> R<retract_accel> T<travel_accel>
+11:51:56 < echo:  M204 P500.00 R1000.00 T1000.00
+11:51:56 < echo:; Advanced: B<min_segment_time_us> S<min_feedrate> T<min_travel_feedrate> X<max_x_jerk> Y<max_y_jerk> Z<max_z_jerk> E<max_e_jerk>
+11:51:56 < echo:  M205 B20000.00 S0.00 T0.00 X5.00 Y5.00 Z0.30 E5.00
+11:51:56 < echo:; Home offset:
+11:51:56 < echo:  M206 X0.00 Y0.00 Z0.00
+11:51:56 < echo:; Auto Bed Leveling:
+11:51:56 < echo:  M420 S0
+11:51:56 < echo:  G29 W I0 J0 Z-1.73850
+11:51:56 < echo:  G29 W I1 J0 Z-1.02500
+11:51:56 < echo:  G29 W I2 J0 Z-0.24950
+11:51:56 < echo:  G29 W I3 J0 Z0.60800
+11:51:56 < echo:  G29 W I0 J1 Z-1.38000
+11:51:56 < echo:  G29 W I1 J1 Z-0.75100
+11:51:56 < echo:  G29 W I2 J1 Z0.02450
+11:51:56 < echo:  G29 W I3 J1 Z0.81650
+11:51:56 < echo:  G29 W I0 J2 Z-1.04850
+11:51:56 < echo:  G29 W I1 J2 Z-0.47400
+11:51:56 < echo:  G29 W I2 J2 Z0.25750
+11:51:56 < echo:  G29 W I3 J2 Z1.01750
+11:51:56 < echo:  G29 W I0 J3 Z-0.68150
+11:51:56 < echo:  G29 W I1 J3 Z-0.15850
+11:51:56 < echo:  G29 W I2 J3 Z0.50600
+11:51:56 < echo:  G29 W I3 J3 Z1.21250
+11:51:56 < echo:; Material heatup parameters:
+11:51:56 < echo:  M145 S0 H200.00 B60.00 F255
+11:51:56 < echo:  M145 S1 H240.00 B70.00 F255
+11:51:56 < echo:; PID settings:
+11:51:56 < echo:  M301 P12.20 I0.46 D89.57
+11:51:56 < echo:  M304 P198.96 I38.80 D680.25
+11:51:56 < echo:; Power-Loss Recovery:
+11:51:56 < echo:  M413 S1
+11:51:56 < echo:; Z-Probe Offset (mm):
+11:51:56 < echo:  M851 X-43.00 Y-10.00 Z-0.95
+11:51:56 < echo:; Filament load/unload lengths:
+11:51:56 < echo:  M603 L0.00 U100.00
+11:51:56 < echo:; UI Language:
+11:51:56 < echo:  M414 S1
+11:51:56 < ok
