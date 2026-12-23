@@ -1,6 +1,6 @@
 # Ender-3 Pro ノズルPID調整の手順書
 
-PCとEnder-3 ProをUSBでつなぎ、ノズルのPIDを自動調整して本体に保存する手順です。`pid.py` で設定を読み、200℃で調整し、保持できることを確かめてから保存します。後半は、2026-12-23に実際に行った作業と、前回までの資料の記録です。
+PCとEnder-3 ProをUSBでつなぎ、ノズルのPIDを自動調整して本体に保存する手順です。`pid.py` で設定を読み、200℃で調整し、保持できることを確かめてから保存します。後半は2026-12-23に実際に行った作業と、前回までの資料の記録です。
 
 ## 1. 対象と前提
 
@@ -21,7 +21,7 @@ PCとEnder-3 ProをUSBでつなぎ、ノズルのPIDを自動調整して本体�
 
 ## 2. スクリプトの動き
 
-`pid.py` はサブコマンドを1つ実行するたびにポートを開き、閉じます。DTR・RTSを落としてから開くので、基板はリセットされません。どの実行も、送ったコマンドと本体の応答を時刻つきで `logs/<日時>-<サブコマンド>.log` に残します。
+`pid.py` はサブコマンドを1つ実行するたびにポートを開き、閉じます。DTR・RTSを落としてから開くので、基板はリセットされません。どの実行も送ったコマンドと本体の応答を時刻つきで `logs/<日時>-<サブコマンド>.log` に残します。
 
 | サブコマンド | 送るコマンド | 本体の設定を保存するか |
 |---|---|---|
@@ -139,4 +139,4 @@ PCとEnder-3 ProをUSBでつなぎ、ノズルのPIDを自動調整して本体�
 - [Marlin M303（PID自動調整）](https://marlinfw.org/docs/gcode/M303.html)、[M301（ノズルPIDの設定）](https://marlinfw.org/docs/gcode/M301.html)、[M500（設定の保存）](https://marlinfw.org/docs/gcode/M500.html)、[M503（設定の表示）](https://marlinfw.org/docs/gcode/M503.html)。各コマンドの引数を確かめられます。
 - [短い作業記録](README.md)。
 
-この手順書は、[yuki-inaho/skills の technical-writing](https://github.com/yuki-inaho/skills/tree/main/skills/technical-writing) で構成を決め、[RobTar97/japanese-writing-skills の natural-japanese-writing](https://github.com/RobTar97/japanese-writing-skills/tree/main/skills/natural-japanese-writing)（MIT）のチェックリストで文章を見直しました。
+この手順書は[yuki-inaho/skills の technical-writing](https://github.com/yuki-inaho/skills/tree/main/skills/technical-writing) で構成を決め、[RobTar97/japanese-writing-skills の natural-japanese-writing](https://github.com/RobTar97/japanese-writing-skills/tree/main/skills/natural-japanese-writing)（MIT）のチェックリストで文章を見直しました。さらに [nanaism/yomiyasu](https://github.com/nanaism/yomiyasu)（MIT、3.6.0）の `yomiyasu_lint.py --doc-type manual` で点検し、指摘された読点を直しました。
