@@ -1,0 +1,6 @@
+10:10:47 # g M119 M114
+10:10:47 < echo:���������������
+10:10:47 < Error:Printer halted. kill() called!
+10:10:47 !! 中止: 本体の警告: Error:Printer halted. kill() called!
+10:10:47 > M108
+10:10:48 > M104 S0

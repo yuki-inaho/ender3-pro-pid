@@ -1,0 +1,37 @@
+10:07:30 # autofile logs/20261223-141334-info.log
+10:07:32 > M21
+10:07:32 < echo:SD card ok
+10:07:32 < ok
+10:07:33 > M20
+10:07:33 < Begin file list
+10:07:33 < VIAORC~1.GCO 69749
+10:07:33 < (masked).GCO 1981265
+10:07:33 < (masked).GCO 2374169
+10:07:33 < /TRASH-~1/FILES/200MMT~1.GCO 69749
+10:07:33 < (masked).GCO 12243376
+10:07:33 < (masked).GCO 14237871
+10:07:33 < (masked).GCO 3838058
+10:07:33 < /OLD/200MMT~1.GCO 69986
+10:07:33 < (masked).GCO 3192907
+10:07:33 < (masked).GCO 3192958
+10:07:33 < (masked).GCO 2921748
+10:07:33 < (masked).GCO 4173601
+10:07:33 < End file list
+10:07:33 < ok
+10:07:36 > M28 auto0.g
+10:07:36 < echo:Now fresh file: auto0.g
+10:07:36 < Writing to file: auto0.g
+10:07:36 < ok
+10:07:38 > M200 S0 D1.75
+10:07:38 < Error:No Checksum with line number, Last Line: 0
+10:07:38 !! 中止: 本体の警告: Error:No Checksum with line number, Last Line: 0
+10:07:38 > M108
+10:07:39 > M104 S0
+10:07:39 < Resend: 1
+10:07:39 < ok
+10:07:39 < Error:No Checksum with line number, Last Line: 0
+10:07:39 < Resend: 1
+10:07:39 < ok
+10:07:39 < Error:No Checksum with line number, Last Line: 0
+10:07:39 < Resend: 1
+10:07:39 < ok

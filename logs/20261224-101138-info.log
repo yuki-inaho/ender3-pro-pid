@@ -1,0 +1,10 @@
+10:11:38 # info
+10:11:40 > M105
+10:11:40 < Error:Line Number is not Last Line Number+1, Last Line: 0
+10:11:40 !! 中止: 本体の警告: Error:Line Number is not Last Line Number+1, Last Line: 0
+10:11:40 > M108
+10:11:40 > M104 S0
+10:11:41 < Resend: 1
+10:11:41 < ok
+10:11:41 < ok
+10:11:41 < ok

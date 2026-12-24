@@ -1,0 +1,47 @@
+15:11:48 # g M105 M114 M501
+15:11:50 > M105
+15:11:50 < ok T:98.16 /0.00 B:25.40 /0.00 @:0 B@:0
+15:11:50 > M105
+15:11:50 < ok T:97.94 /0.00 B:25.45 /0.00 @:0 B@:0
+15:11:51 > M114
+15:11:51 < X:-5.00 Y:-5.00 Z:30.00 E:50.00 Count X:-400 Y:-400 Z:12000
+15:11:51 < ok
+15:11:51 > M105
+15:11:51 < ok T:97.25 /0.00 B:25.43 /0.00 @:0 B@:0
+15:11:52 > M501
+15:11:52 < echo:V83 stored settings retrieved (699 bytes; crc 33376)
+15:11:52 > M105
+15:11:52 < echo:  G21    ; Units in mm (mm)
+15:11:52 < echo:  M149 C ; Units in Celsius
+15:11:52 < echo:; Filament settings: Disabled
+15:11:52 < echo:  M200 S0 D1.75
+15:11:52 < echo:; Steps per unit:
+15:11:52 < echo: M92 X80.00 Y80.00 Z400.00 E93.00
+15:11:52 < echo:; Maximum feedrates (units/s):
+15:11:52 < echo:  M203 X500.00 Y500.00 Z10.00 E50.00
+15:11:52 < echo:; Maximum Acceleration (units/s2):
+15:11:52 < echo:  M201 X500.00 Y500.00 Z100.00 E5000.00
+15:11:52 < echo:; Acceleration (units/s2): P<print_accel> R<retract_accel> T<travel_accel>
+15:11:52 < echo:  M204 P500.00 R1000.00 T500.00
+15:11:52 < echo:; Advanced: B<min_segment_time_us> S<min_feedrate> T<min_travel_feedrate> X<max_x_jerk> Y<max_y_jerk> Z<max_z_jerk> E<max_e_jerk>
+15:11:52 < echo:  M205 B20000.00 S0.00 T0.00 X8.00 Y8.00 Z0.40 E5.00
+15:11:52 < echo:; Home offset:
+15:11:52 < echo:  M206 X0.00 Y0.00 Z0.00
+15:11:52 < echo:; Auto Bed Leveling:
+15:11:52 < echo:  M420 S0
+15:11:52 < echo:; Material heatup parameters:
+15:11:52 < echo:  M145 S0 H200.00 B60.00 F255
+15:11:52 < echo:  M145 S1 H240.00 B70.00 F255
+15:11:52 < echo:; PID settings:
+15:11:52 < echo:  M301 P33.93 I4.07 D70.73
+15:11:52 < echo:  M304 P198.96 I38.80 D680.25
+15:11:52 < echo:; Power-Loss Recovery:
+15:11:52 < echo:  M413 S1
+15:11:52 < echo:; Z-Probe Offset (mm):
+15:11:52 < echo:  M851 X-43.00 Y-10.00 Z-0.95
+15:11:52 < echo:; Filament load/unload lengths:
+15:11:52 < echo:  M603 L0.00 U100.00
+15:11:52 < echo:; UI Language:
+15:11:52 < echo:  M414 S1
+15:11:52 < ok
+15:11:52 < ok T:96.68 /0.00 B:25.31 /0.00 @:0 B@:0

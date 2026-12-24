@@ -1,0 +1,2328 @@
+10:12:40 # g M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119 M119
+10:12:42 > M119
+10:12:42 > M105
+10:12:42 < Reporting endstop status
+10:12:42 < x_min: open
+10:12:42 < y_min: open
+10:12:42 < z_min: TRIGGERED
+10:12:43 > M119
+10:12:43 < ok
+10:12:43 > M105
+10:12:43 < ok T:36.15 /0.00 B:27.53 /0.00 @:0 B@:0
+10:12:44 < Reporting endstop status
+10:12:44 > M119
+10:12:44 < x_min: open
+10:12:44 < y_min: open
+10:12:44 < z_min: TRIGGERED
+10:12:44 > M105
+10:12:45 < ok
+10:12:45 < ok T:36.00 /0.00 B:27.53 /0.00 @:0 B@:0
+10:12:45 > M119
+10:12:45 < Reporting endstop status
+10:12:45 > M105
+10:12:45 < x_min: open
+10:12:45 < y_min: open
+10:12:45 < z_min: TRIGGERED
+10:12:46 > M119
+10:12:46 < ok
+10:12:46 < ok T:35.92 /0.00 B:27.44 /0.00 @:0 B@:0
+10:12:46 > M105
+10:12:46 < Reporting endstop status
+10:12:46 < x_min: open
+10:12:46 < y_min: open
+10:12:46 < z_min: TRIGGERED
+10:12:47 > M119
+10:12:47 > M105
+10:12:47 < ok
+10:12:47 < ok T:35.71 /0.00 B:27.53 /0.00 @:0 B@:0
+10:12:48 > M119
+10:12:48 < Reporting endstop status
+10:12:48 < x_min: open
+10:12:48 < y_min: open
+10:12:48 < z_min: TRIGGERED
+10:12:48 > M105
+10:12:49 < ok
+10:12:49 > M119
+10:12:49 < ok T:35.67 /0.00 B:27.41 /0.00 @:0 B@:0
+10:12:49 > M105
+10:12:49 < Reporting endstop status
+10:12:49 < x_min: open
+10:12:49 < y_min: open
+10:12:49 < z_min: TRIGGERED
+10:12:50 > M119
+10:12:50 < ok
+10:12:50 > M105
+10:12:50 < ok T:35.54 /0.00 B:27.36 /0.00 @:0 B@:0
+10:12:50 < Reporting endstop status
+10:12:50 > M119
+10:12:50 < x_min: open
+10:12:50 < y_min: open
+10:12:50 < z_min: TRIGGERED
+10:12:51 > M105
+10:12:51 < ok
+10:12:51 < ok T:35.33 /0.00 B:27.36 /0.00 @:0 B@:0
+10:12:51 > M119
+10:12:52 < Reporting endstop status
+10:12:52 > M105
+10:12:52 < x_min: open
+10:12:52 < y_min: open
+10:12:52 < z_min: TRIGGERED
+10:12:52 > M119
+10:12:53 < ok
+10:12:53 < ok T:35.33 /0.00 B:27.33 /0.00 @:0 B@:0
+10:12:53 > M105
+10:12:53 < Reporting endstop status
+10:12:53 < x_min: open
+10:12:53 < y_min: open
+10:12:53 < z_min: TRIGGERED
+10:12:53 > M119
+10:12:54 > M105
+10:12:54 < ok
+10:12:54 < ok T:35.15 /0.00 B:27.39 /0.00 @:0 B@:0
+10:12:54 > M119
+10:12:55 < Reporting endstop status
+10:12:55 < x_min: open
+10:12:55 < y_min: open
+10:12:55 < z_min: TRIGGERED
+10:12:55 > M105
+10:12:55 < ok
+10:12:55 > M119
+10:12:55 < ok T:35.02 /0.00 B:27.39 /0.00 @:0 B@:0
+10:12:56 > M105
+10:12:56 < Reporting endstop status
+10:12:56 < x_min: open
+10:12:56 < y_min: open
+10:12:56 < z_min: TRIGGERED
+10:12:56 > M119
+10:12:57 < ok
+10:12:57 > M105
+10:12:57 < ok T:35.00 /0.00 B:27.36 /0.00 @:0 B@:0
+10:12:57 < Reporting endstop status
+10:12:57 > M119
+10:12:57 < x_min: open
+10:12:57 < y_min: open
+10:12:57 < z_min: TRIGGERED
+10:12:58 > M105
+10:12:58 < ok
+10:12:58 < ok T:34.90 /0.00 B:27.33 /0.00 @:0 B@:0
+10:12:58 > M119
+10:12:59 < Reporting endstop status
+10:12:59 > M105
+10:12:59 < x_min: open
+10:12:59 < y_min: open
+10:12:59 < z_min: TRIGGERED
+10:12:59 > M119
+10:12:59 < ok
+10:12:59 < ok T:34.61 /0.00 B:27.33 /0.00 @:0 B@:0
+10:13:00 > M105
+10:13:00 < Reporting endstop status
+10:13:00 < x_min: open
+10:13:00 < y_min: open
+10:13:00 < z_min: TRIGGERED
+10:13:00 > M119
+10:13:01 > M105
+10:13:01 < ok
+10:13:01 < ok T:34.58 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:01 > M119
+10:13:01 < Reporting endstop status
+10:13:01 < x_min: open
+10:13:01 < y_min: open
+10:13:01 < z_min: TRIGGERED
+10:13:02 > M105
+10:13:02 < ok
+10:13:02 > M119
+10:13:02 < ok T:34.53 /0.00 B:27.36 /0.00 @:0 B@:0
+10:13:03 > M105
+10:13:03 < Reporting endstop status
+10:13:03 < x_min: open
+10:13:03 < y_min: open
+10:13:03 < z_min: TRIGGERED
+10:13:03 > M119
+10:13:04 < ok
+10:13:04 > M105
+10:13:04 < ok T:34.35 /0.00 B:27.33 /0.00 @:0 B@:0
+10:13:04 < Reporting endstop status
+10:13:04 > M119
+10:13:04 < x_min: open
+10:13:04 < y_min: open
+10:13:04 < z_min: TRIGGERED
+10:13:04 > M105
+10:13:05 < ok
+10:13:05 < ok T:34.19 /0.00 B:27.30 /0.00 @:0 B@:0
+10:13:05 > M119
+10:13:05 < Reporting endstop status
+10:13:05 > M105
+10:13:05 < x_min: open
+10:13:05 < y_min: open
+10:13:05 < z_min: TRIGGERED
+10:13:06 > M119
+10:13:06 < ok
+10:13:06 < ok T:34.14 /0.00 B:27.30 /0.00 @:0 B@:0
+10:13:06 > M105
+10:13:07 < Reporting endstop status
+10:13:07 < x_min: open
+10:13:07 < y_min: open
+10:13:07 < z_min: TRIGGERED
+10:13:07 > M119
+10:13:07 > M105
+10:13:08 < ok
+10:13:08 < ok T:34.06 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:08 > M119
+10:13:08 < Reporting endstop status
+10:13:08 < x_min: open
+10:13:08 < y_min: open
+10:13:08 < z_min: TRIGGERED
+10:13:08 > M105
+10:13:09 < ok
+10:13:09 > M119
+10:13:09 < ok T:33.80 /0.00 B:27.30 /0.00 @:0 B@:0
+10:13:09 > M105
+10:13:10 < Reporting endstop status
+10:13:10 < x_min: open
+10:13:10 < y_min: open
+10:13:10 < z_min: TRIGGERED
+10:13:10 > M119
+10:13:10 < ok
+10:13:10 > M105
+10:13:10 < ok T:33.75 /0.00 B:27.30 /0.00 @:0 B@:0
+10:13:11 < Reporting endstop status
+10:13:11 > M119
+10:13:11 < x_min: open
+10:13:11 < y_min: open
+10:13:11 < z_min: TRIGGERED
+10:13:11 > M105
+10:13:12 < ok
+10:13:12 < ok T:33.75 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:12 > M119
+10:13:12 < Reporting endstop status
+10:13:12 > M105
+10:13:12 < x_min: open
+10:13:12 < y_min: open
+10:13:12 < z_min: TRIGGERED
+10:13:13 > M119
+10:13:13 < ok
+10:13:13 < ok T:33.54 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:13 > M105
+10:13:14 < Reporting endstop status
+10:13:14 < x_min: open
+10:13:14 < y_min: open
+10:13:14 < z_min: TRIGGERED
+10:13:14 > M119
+10:13:14 > M105
+10:13:14 < ok
+10:13:14 < ok T:33.33 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:15 > M119
+10:13:15 < Reporting endstop status
+10:13:15 < x_min: open
+10:13:15 < y_min: open
+10:13:15 < z_min: TRIGGERED
+10:13:15 > M105
+10:13:16 < ok
+10:13:16 > M119
+10:13:16 < ok T:33.33 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:16 > M105
+10:13:16 < Reporting endstop status
+10:13:16 < x_min: open
+10:13:16 < y_min: open
+10:13:16 < z_min: TRIGGERED
+10:13:17 > M119
+10:13:17 < ok
+10:13:17 > M105
+10:13:17 < ok T:33.33 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:18 < Reporting endstop status
+10:13:18 > M119
+10:13:18 < x_min: open
+10:13:18 < y_min: open
+10:13:18 < z_min: TRIGGERED
+10:13:18 > M105
+10:13:18 < ok
+10:13:18 < ok T:33.07 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:19 > M119
+10:13:19 < Reporting endstop status
+10:13:19 > M105
+10:13:19 < x_min: open
+10:13:19 < y_min: open
+10:13:19 < z_min: TRIGGERED
+10:13:20 > M119
+10:13:20 < ok
+10:13:20 < ok T:32.99 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:20 > M105
+10:13:20 < Reporting endstop status
+10:13:20 < x_min: open
+10:13:20 < y_min: open
+10:13:20 < z_min: TRIGGERED
+10:13:21 > M119
+10:13:21 > M105
+10:13:21 < ok
+10:13:21 < ok T:32.92 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:22 > M119
+10:13:22 < Reporting endstop status
+10:13:22 < x_min: open
+10:13:22 < y_min: open
+10:13:22 < z_min: TRIGGERED
+10:13:22 > M105
+10:13:23 < ok
+10:13:23 > M119
+10:13:23 < ok T:32.89 /0.00 B:27.30 /0.00 @:0 B@:0
+10:13:23 > M105
+10:13:23 < Reporting endstop status
+10:13:23 < x_min: open
+10:13:23 < y_min: open
+10:13:23 < z_min: TRIGGERED
+10:13:24 > M119
+10:13:24 < ok
+10:13:24 > M105
+10:13:24 < ok T:32.86 /0.00 B:27.24 /0.00 @:0 B@:0
+10:13:25 < Reporting endstop status
+10:13:25 > M119
+10:13:25 < x_min: open
+10:13:25 < y_min: open
+10:13:25 < z_min: TRIGGERED
+10:13:25 > M105
+10:13:25 < ok
+10:13:25 < ok T:32.58 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:26 > M119
+10:13:26 < Reporting endstop status
+10:13:26 > M105
+10:13:26 < x_min: open
+10:13:26 < y_min: open
+10:13:26 < z_min: TRIGGERED
+10:13:26 > M119
+10:13:27 < ok
+10:13:27 < ok T:32.53 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:27 > M105
+10:13:27 < Reporting endstop status
+10:13:27 < x_min: open
+10:13:27 < y_min: open
+10:13:27 < z_min: TRIGGERED
+10:13:27 > M119
+10:13:28 > M105
+10:13:28 < ok
+10:13:28 < ok T:32.47 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:28 > M119
+10:13:29 < Reporting endstop status
+10:13:29 < x_min: open
+10:13:29 < y_min: open
+10:13:29 < z_min: TRIGGERED
+10:13:29 > M105
+10:13:29 < ok
+10:13:29 > M119
+10:13:29 < ok T:32.37 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:29 < echo:Unknown command: "9"
+10:13:29 < ok
+10:13:29 < ok T:32.37 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:29 < echo:Unknown command: "9"
+10:13:29 < ok
+10:13:29 < ok T:32.37 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:30 > M105
+10:13:30 < Reporting endstop status
+10:13:30 < x_min: open
+10:13:30 < y_min: open
+10:13:30 < z_min: TRIGGERED
+10:13:30 > M119
+10:13:31 < ok
+10:13:31 > M105
+10:13:31 < ok T:32.29 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:31 < Reporting endstop status
+10:13:31 > M119
+10:13:31 < x_min: open
+10:13:31 < y_min: open
+10:13:31 < z_min: TRIGGERED
+10:13:32 > M105
+10:13:32 < ok
+10:13:32 < ok T:32.08 /0.00 B:27.24 /0.00 @:0 B@:0
+10:13:32 > M119
+10:13:33 < Reporting endstop status
+10:13:33 > M105
+10:13:33 < x_min: open
+10:13:33 < y_min: open
+10:13:33 < z_min: TRIGGERED
+10:13:33 > M119
+10:13:33 < ok
+10:13:33 < ok T:32.08 /0.00 B:27.24 /0.00 @:0 B@:0
+10:13:34 > M105
+10:13:34 < Reporting endstop status
+10:13:34 < x_min: open
+10:13:34 < y_min: open
+10:13:34 < z_min: TRIGGERED
+10:13:34 > M119
+10:13:35 > M105
+10:13:35 < ok
+10:13:35 < ok T:32.06 /0.00 B:27.24 /0.00 @:0 B@:0
+10:13:35 > M119
+10:13:35 < Reporting endstop status
+10:13:35 < x_min: open
+10:13:35 < y_min: open
+10:13:35 < z_min: TRIGGERED
+10:13:36 > M105
+10:13:36 < ok
+10:13:36 > M119
+10:13:36 < ok T:31.95 /0.00 B:27.24 /0.00 @:0 B@:0
+10:13:36 < echo:Unknown command: "9"
+10:13:36 < ok
+10:13:36 < ok T:31.95 /0.00 B:27.24 /0.00 @:0 B@:0
+10:13:36 < echo:Unknown command: "9"
+10:13:36 < ok
+10:13:36 < echo:Unknown command: "5"
+10:13:36 < ok
+10:13:37 > M105
+10:13:37 < Reporting endstop status
+10:13:37 < x_min: open
+10:13:37 < y_min: open
+10:13:37 < z_min: TRIGGERED
+10:13:37 > M119
+10:13:38 < ok
+10:13:38 > M105
+10:13:38 < ok T:31.77 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:38 < Reporting endstop status
+10:13:38 > M119
+10:13:38 < x_min: open
+10:13:38 < y_min: open
+10:13:38 < z_min: TRIGGERED
+10:13:39 > M105
+10:13:39 < ok
+10:13:39 < ok T:31.74 /0.00 B:27.24 /0.00 @:0 B@:0
+10:13:39 > M119
+10:13:39 < Reporting endstop status
+10:13:39 > M105
+10:13:39 < x_min: open
+10:13:39 < y_min: open
+10:13:39 < z_min: TRIGGERED
+10:13:40 > M119
+10:13:40 < ok
+10:13:40 < ok T:31.69 /0.00 B:27.27 /0.00 @:0 B@:0
+10:13:40 > M105
+10:13:41 < Reporting endstop status
+10:13:41 < x_min: open
+10:13:41 < y_min: open
+10:13:41 < z_min: TRIGGERED
+10:13:41 > M119
+10:13:41 > M105
+10:13:42 < ok
+10:13:42 < ok T:31.67 /0.00 B:27.24 /0.00 @:0 B@:0
+10:13:42 > M119
+10:13:42 < Reporting endstop status
+10:13:42 < x_min: open
+10:13:42 < y_min: open
+10:13:42 < z_min: TRIGGERED
+10:13:42 > M105
+10:13:43 < ok
+10:13:43 > M119
+10:13:43 < ok T:31.61 /0.00 B:27.22 /0.00 @:0 B@:0
+10:13:43 < echo:Unknown command: "9"
+10:13:43 < ok
+10:13:43 < ok T:31.61 /0.00 B:27.22 /0.00 @:0 B@:0
+10:13:43 < echo:Unknown command: "9"
+10:13:43 < ok
+10:13:43 < ok T:31.61 /0.00 B:27.22 /0.00 @:0 B@:0
+10:13:43 > M105
+10:13:44 < Reporting endstop status
+10:13:44 < x_min: open
+10:13:44 < y_min: open
+10:13:44 < z_min: TRIGGERED
+10:13:44 > M119
+10:13:44 < ok
+10:13:44 > M105
+10:13:44 < ok T:31.59 /0.00 B:27.19 /0.00 @:0 B@:0
+10:13:45 < Reporting endstop status
+10:13:45 > M119
+10:13:45 < x_min: open
+10:13:45 < y_min: open
+10:13:45 < z_min: TRIGGERED
+10:13:45 > M105
+10:13:46 < ok
+10:13:46 < ok T:31.33 /0.00 B:27.16 /0.00 @:0 B@:0
+10:13:46 > M119
+10:13:46 < Reporting endstop status
+10:13:46 > M105
+10:13:46 < x_min: open
+10:13:46 < y_min: open
+10:13:46 < z_min: TRIGGERED
+10:13:47 > M119
+10:13:47 < ok
+10:13:47 < ok T:31.30 /0.00 B:27.22 /0.00 @:0 B@:0
+10:13:47 > M105
+10:13:48 < Reporting endstop status
+10:13:48 < x_min: open
+10:13:48 < y_min: open
+10:13:48 < z_min: TRIGGERED
+10:13:48 > M119
+10:13:48 > M105
+10:13:48 < ok
+10:13:48 < ok T:31.25 /0.00 B:27.10 /0.00 @:0 B@:0
+10:13:49 > M119
+10:13:49 < Reporting endstop status
+10:13:49 < x_min: open
+10:13:49 < y_min: open
+10:13:49 < z_min: TRIGGERED
+10:13:49 > M105
+10:13:50 < ok
+10:13:50 > M119
+10:13:50 < ok T:31.25 /0.00 B:27.13 /0.00 @:0 B@:0
+10:13:50 < echo:Unknown command: "9"
+10:13:50 < ok
+10:13:50 < ok T:31.25 /0.00 B:27.13 /0.00 @:0 B@:0
+10:13:50 < echo:Unknown command: "9"
+10:13:50 < ok
+10:13:50 < ok T:31.25 /0.00 B:27.13 /0.00 @:0 B@:0
+10:13:50 > M105
+10:13:50 < Reporting endstop status
+10:13:50 < x_min: open
+10:13:50 < y_min: open
+10:13:50 < z_min: TRIGGERED
+10:13:51 > M119
+10:13:51 < ok
+10:13:51 > M105
+10:13:51 < ok T:31.20 /0.00 B:27.10 /0.00 @:0 B@:0
+10:13:52 < Reporting endstop status
+10:13:52 > M119
+10:13:52 < x_min: open
+10:13:52 < y_min: open
+10:13:52 < z_min: TRIGGERED
+10:13:52 > M105
+10:13:53 < ok
+10:13:53 < ok T:31.07 /0.00 B:27.07 /0.00 @:0 B@:0
+10:13:53 > M119
+10:13:53 < Reporting endstop status
+10:13:53 > M105
+10:13:53 < x_min: open
+10:13:53 < y_min: open
+10:13:53 < z_min: TRIGGERED
+10:13:54 > M119
+10:13:54 < ok
+10:13:54 < ok T:30.96 /0.00 B:27.22 /0.00 @:0 B@:0
+10:13:54 > M105
+10:13:54 < Reporting endstop status
+10:13:54 < x_min: open
+10:13:54 < y_min: open
+10:13:54 < z_min: TRIGGERED
+10:13:55 > M119
+10:13:55 > M105
+10:13:55 < ok
+10:13:55 < ok T:30.83 /0.00 B:27.07 /0.00 @:0 B@:0
+10:13:56 > M119
+10:13:56 < Reporting endstop status
+10:13:56 < x_min: open
+10:13:56 < y_min: open
+10:13:56 < z_min: TRIGGERED
+10:13:56 > M105
+10:13:57 < ok
+10:13:57 > M119
+10:13:57 < ok T:30.83 /0.00 B:27.05 /0.00 @:0 B@:0
+10:13:57 < echo:Unknown command: "9"
+10:13:57 < ok
+10:13:57 < ok T:30.83 /0.00 B:27.05 /0.00 @:0 B@:0
+10:13:57 < echo:Unknown command: "9"
+10:13:57 < ok
+10:13:57 < echo:Unknown command: "105"
+10:13:57 < ok
+10:13:57 > M105
+10:13:57 < Reporting endstop status
+10:13:57 < x_min: open
+10:13:57 < y_min: open
+10:13:57 < z_min: TRIGGERED
+10:13:58 > M119
+10:13:58 < ok
+10:13:58 > M105
+10:13:58 < ok T:30.83 /0.00 B:27.07 /0.00 @:0 B@:0
+10:13:59 < Reporting endstop status
+10:13:59 > M119
+10:13:59 < x_min: open
+10:13:59 < y_min: open
+10:13:59 < z_min: TRIGGERED
+10:13:59 > M105
+10:13:59 < ok
+10:13:59 < ok T:30.81 /0.00 B:27.10 /0.00 @:0 B@:0
+10:14:00 > M119
+10:14:00 < Reporting endstop status
+10:14:00 > M105
+10:14:00 < x_min: open
+10:14:00 < y_min: open
+10:14:00 < z_min: TRIGGERED
+10:14:00 > M119
+10:14:01 < ok
+10:14:01 < ok T:30.65 /0.00 B:26.99 /0.00 @:0 B@:0
+10:14:01 > M105
+10:14:01 < Reporting endstop status
+10:14:01 < x_min: open
+10:14:01 < y_min: open
+10:14:01 < z_min: TRIGGERED
+10:14:01 > M119
+10:14:02 > M105
+10:14:02 < ok
+10:14:02 < ok T:30.60 /0.00 B:26.96 /0.00 @:0 B@:0
+10:14:02 > M119
+10:14:03 < Reporting endstop status
+10:14:03 < x_min: open
+10:14:03 < y_min: open
+10:14:03 < z_min: TRIGGERED
+10:14:03 > M105
+10:14:03 < ok
+10:14:03 > M119
+10:14:03 < ok T:30.44 /0.00 B:26.96 /0.00 @:0 B@:0
+10:14:03 < echo:Unknown command: "9"
+10:14:03 < ok
+10:14:03 < ok T:30.44 /0.00 B:26.96 /0.00 @:0 B@:0
+10:14:03 < echo:Unknown command: "9"
+10:14:03 < ok
+10:14:03 < ok T:30.44 /0.00 B:26.96 /0.00 @:0 B@:0
+10:14:04 > M105
+10:14:04 < Reporting endstop status
+10:14:04 < x_min: open
+10:14:04 < y_min: open
+10:14:04 < z_min: TRIGGERED
+10:14:04 > M119
+10:14:05 < ok
+10:14:05 > M105
+10:14:05 < ok T:30.42 /0.00 B:27.02 /0.00 @:0 B@:0
+10:14:05 < Reporting endstop status
+10:14:05 > M119
+10:14:05 < x_min: open
+10:14:05 < y_min: open
+10:14:05 < z_min: TRIGGERED
+10:14:06 > M105
+10:14:06 < ok
+10:14:06 < ok T:30.42 /0.00 B:27.05 /0.00 @:0 B@:0
+10:14:06 > M119
+10:14:07 < Reporting endstop status
+10:14:07 > M105
+10:14:07 < x_min: open
+10:14:07 < y_min: open
+10:14:07 < z_min: TRIGGERED
+10:14:07 > M119
+10:14:08 < ok
+10:14:08 < ok T:30.42 /0.00 B:27.02 /0.00 @:0 B@:0
+10:14:08 > M105
+10:14:08 < Reporting endstop status
+10:14:08 < x_min: open
+10:14:08 < y_min: open
+10:14:08 < z_min: TRIGGERED
+10:14:08 > M119
+10:14:09 > M105
+10:14:09 < ok
+10:14:09 < ok T:30.42 /0.00 B:26.96 /0.00 @:0 B@:0
+10:14:09 > M119
+10:14:09 < Reporting endstop status
+10:14:09 < x_min: open
+10:14:09 < y_min: open
+10:14:09 < z_min: TRIGGERED
+10:14:10 > M105
+10:14:10 < ok
+10:14:10 > M119
+10:14:10 < ok T:30.36 /0.00 B:26.90 /0.00 @:0 B@:0
+10:14:10 < echo:Unknown command: "9"
+10:14:10 < ok
+10:14:10 < ok T:30.36 /0.00 B:26.90 /0.00 @:0 B@:0
+10:14:10 < echo:Unknown command: "9"
+10:14:10 < ok
+10:14:10 < echo:Unknown command: "5"
+10:14:10 < ok
+10:14:11 > M105
+10:14:11 < Reporting endstop status
+10:14:11 < x_min: open
+10:14:11 < y_min: open
+10:14:11 < z_min: TRIGGERED
+10:14:11 > M119
+10:14:12 < ok
+10:14:12 > M105
+10:14:12 < ok T:30.23 /0.00 B:26.87 /0.00 @:0 B@:0
+10:14:12 < Reporting endstop status
+10:14:12 > M119
+10:14:12 < x_min: open
+10:14:12 < y_min: open
+10:14:12 < z_min: TRIGGERED
+10:14:13 > M105
+10:14:13 < ok
+10:14:13 < ok T:30.05 /0.00 B:26.93 /0.00 @:0 B@:0
+10:14:13 > M119
+10:14:14 < Reporting endstop status
+10:14:14 > M105
+10:14:14 < x_min: open
+10:14:14 < y_min: open
+10:14:14 < z_min: TRIGGERED
+10:14:14 > M119
+10:14:14 < ok
+10:14:14 < ok T:30.03 /0.00 B:26.87 /0.00 @:0 B@:0
+10:14:15 > M105
+10:14:15 < Reporting endstop status
+10:14:15 < x_min: open
+10:14:15 < y_min: open
+10:14:15 < z_min: TRIGGERED
+10:14:15 > M119
+10:14:16 > M105
+10:14:16 < ok
+10:14:16 < ok T:30.00 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:16 > M119
+10:14:16 < Reporting endstop status
+10:14:16 < x_min: open
+10:14:16 < y_min: open
+10:14:16 < z_min: TRIGGERED
+10:14:16 > M105
+10:14:17 < ok
+10:14:17 > M119
+10:14:17 < ok T:30.00 /0.00 B:26.85 /0.00 @:0 B@:0
+10:14:17 < echo:Unknown command: "9"
+10:14:17 < ok
+10:14:17 < ok T:30.00 /0.00 B:26.85 /0.00 @:0 B@:0
+10:14:17 < echo:Unknown command: "9"
+10:14:17 < ok
+10:14:17 < ok T:30.00 /0.00 B:26.85 /0.00 @:0 B@:0
+10:14:17 > M105
+10:14:18 < Reporting endstop status
+10:14:18 < x_min: open
+10:14:18 < y_min: open
+10:14:18 < z_min: TRIGGERED
+10:14:18 > M119
+10:14:18 < ok
+10:14:18 > M105
+10:14:18 < ok T:30.00 /0.00 B:26.87 /0.00 @:0 B@:0
+10:14:19 < Reporting endstop status
+10:14:19 > M119
+10:14:19 < x_min: open
+10:14:19 < y_min: open
+10:14:19 < z_min: TRIGGERED
+10:14:19 > M105
+10:14:20 < ok
+10:14:20 < ok T:30.00 /0.00 B:26.85 /0.00 @:0 B@:0
+10:14:20 > M119
+10:14:20 < Reporting endstop status
+10:14:20 > M105
+10:14:20 < x_min: open
+10:14:20 < y_min: open
+10:14:20 < z_min: TRIGGERED
+10:14:21 > M119
+10:14:21 < ok
+10:14:21 < ok T:29.91 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:21 > M105
+10:14:22 < Reporting endstop status
+10:14:22 < x_min: open
+10:14:22 < y_min: open
+10:14:22 < z_min: TRIGGERED
+10:14:22 > M119
+10:14:22 > M105
+10:14:22 < ok
+10:14:22 < ok T:29.74 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:23 > M119
+10:14:23 < Reporting endstop status
+10:14:23 < x_min: open
+10:14:23 < y_min: open
+10:14:23 < z_min: TRIGGERED
+10:14:23 > M105
+10:14:24 < ok
+10:14:24 > M119
+10:14:24 < ok T:29.63 /0.00 B:26.85 /0.00 @:0 B@:0
+10:14:24 < echo:Unknown command: "9"
+10:14:24 < ok
+10:14:24 < ok T:29.63 /0.00 B:26.85 /0.00 @:0 B@:0
+10:14:24 < echo:Unknown command: "9"
+10:14:24 < ok
+10:14:24 < ok T:29.63 /0.00 B:26.85 /0.00 @:0 B@:0
+10:14:24 > M105
+10:14:24 < Reporting endstop status
+10:14:24 < x_min: open
+10:14:24 < y_min: open
+10:14:24 < z_min: TRIGGERED
+10:14:25 > M119
+10:14:25 < ok
+10:14:25 > M105
+10:14:25 < ok T:29.66 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:26 < Reporting endstop status
+10:14:26 > M119
+10:14:26 < x_min: open
+10:14:26 < y_min: open
+10:14:26 < z_min: TRIGGERED
+10:14:26 > M105
+10:14:27 < ok
+10:14:27 < ok T:29.55 /0.00 B:26.87 /0.00 @:0 B@:0
+10:14:27 > M119
+10:14:27 < Reporting endstop status
+10:14:27 > M105
+10:14:27 < x_min: open
+10:14:27 < y_min: open
+10:14:27 < z_min: TRIGGERED
+10:14:28 > M119
+10:14:28 < ok
+10:14:28 < ok T:29.55 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:28 > M105
+10:14:29 < Reporting endstop status
+10:14:29 < x_min: open
+10:14:29 < y_min: open
+10:14:29 < z_min: TRIGGERED
+10:14:29 > M119
+10:14:29 > M105
+10:14:29 < ok
+10:14:29 < ok T:29.55 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:30 > M119
+10:14:30 < Reporting endstop status
+10:14:30 < x_min: open
+10:14:30 < y_min: open
+10:14:30 < z_min: TRIGGERED
+10:14:30 > M105
+10:14:31 < ok
+10:14:31 > M119
+10:14:31 < ok T:29.55 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:31 < echo:Unknown command: "9"
+10:14:31 < ok
+10:14:31 < ok T:29.55 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:31 < echo:Unknown command: "9"
+10:14:31 < ok
+10:14:31 < ok T:29.55 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:31 > M105
+10:14:31 < Reporting endstop status
+10:14:31 < x_min: open
+10:14:31 < y_min: open
+10:14:31 < z_min: TRIGGERED
+10:14:32 > M119
+10:14:32 < ok
+10:14:32 > M105
+10:14:32 < ok T:29.55 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:33 < Reporting endstop status
+10:14:33 > M119
+10:14:33 < x_min: open
+10:14:33 < y_min: open
+10:14:33 < z_min: TRIGGERED
+10:14:33 > M105
+10:14:33 < ok
+10:14:33 < ok T:29.52 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:34 > M119
+10:14:34 < Reporting endstop status
+10:14:34 > M105
+10:14:34 < x_min: open
+10:14:34 < y_min: open
+10:14:34 < z_min: TRIGGERED
+10:14:35 > M119
+10:14:35 < ok
+10:14:35 < ok T:29.40 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:35 > M105
+10:14:35 < Reporting endstop status
+10:14:35 < x_min: open
+10:14:35 < y_min: open
+10:14:35 < z_min: TRIGGERED
+10:14:36 > M119
+10:14:36 > M105
+10:14:36 < ok
+10:14:36 < ok T:29.35 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:37 > M119
+10:14:37 < Reporting endstop status
+10:14:37 < x_min: open
+10:14:37 < y_min: open
+10:14:37 < z_min: TRIGGERED
+10:14:37 > M105
+10:14:37 < ok
+10:14:37 > M119
+10:14:37 < ok T:29.15 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:37 < echo:Unknown command: "9"
+10:14:37 < ok
+10:14:37 < ok T:29.15 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:37 < echo:Unknown command: "9"
+10:14:37 < ok
+10:14:37 < ok T:29.15 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:38 > M105
+10:14:38 < Reporting endstop status
+10:14:38 < x_min: open
+10:14:38 < y_min: open
+10:14:38 < z_min: TRIGGERED
+10:14:38 > M119
+10:14:39 < ok
+10:14:39 > M105
+10:14:39 < ok T:29.12 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:39 < Reporting endstop status
+10:14:39 > M119
+10:14:39 < x_min: open
+10:14:39 < y_min: open
+10:14:39 < z_min: TRIGGERED
+10:14:40 > M105
+10:14:40 < ok
+10:14:40 < ok T:29.09 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:40 > M119
+10:14:41 < Reporting endstop status
+10:14:41 > M105
+10:14:41 < x_min: open
+10:14:41 < y_min: open
+10:14:41 < z_min: TRIGGERED
+10:14:41 > M119
+10:14:42 < ok
+10:14:42 < ok T:29.09 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:42 > M105
+10:14:42 < Reporting endstop status
+10:14:42 < x_min: open
+10:14:42 < y_min: open
+10:14:42 < z_min: TRIGGERED
+10:14:42 > M119
+10:14:43 > M105
+10:14:43 < ok
+10:14:43 < ok T:29.09 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:43 > M119
+10:14:44 < Reporting endstop status
+10:14:44 < x_min: open
+10:14:44 < y_min: open
+10:14:44 < z_min: TRIGGERED
+10:14:44 > M105
+10:14:44 < ok
+10:14:44 > M119
+10:14:44 < ok T:29.09 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:44 < echo:Unknown command: "9"
+10:14:44 < ok
+10:14:44 < ok T:29.09 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:44 < echo:Unknown command: "9"
+10:14:44 < ok
+10:14:44 < ok T:29.09 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:45 > M105
+10:14:45 < Reporting endstop status
+10:14:45 < x_min: open
+10:14:45 < y_min: open
+10:14:45 < z_min: TRIGGERED
+10:14:45 > M119
+10:14:46 < ok
+10:14:46 > M105
+10:14:46 < ok T:29.06 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:46 < Reporting endstop status
+10:14:46 > M119
+10:14:46 < x_min: open
+10:14:46 < y_min: open
+10:14:46 < z_min: TRIGGERED
+10:14:47 > M105
+10:14:47 < ok
+10:14:47 < ok T:29.01 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:47 > M119
+10:14:48 < Reporting endstop status
+10:14:48 > M105
+10:14:48 < x_min: open
+10:14:48 < y_min: open
+10:14:48 < z_min: TRIGGERED
+10:14:48 > M119
+10:14:48 < ok
+10:14:48 < ok T:28.95 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:49 > M105
+10:14:49 < Reporting endstop status
+10:14:49 < x_min: open
+10:14:49 < y_min: open
+10:14:49 < z_min: TRIGGERED
+10:14:49 > M119
+10:14:50 > M105
+10:14:50 < ok
+10:14:50 < ok T:28.92 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:50 > M119
+10:14:50 < Reporting endstop status
+10:14:50 < x_min: open
+10:14:50 < y_min: open
+10:14:50 < z_min: TRIGGERED
+10:14:50 > M105
+10:14:51 < ok
+10:14:51 > M119
+10:14:51 < ok T:28.78 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:51 < echo:Unknown command: "9"
+10:14:51 < ok
+10:14:51 < ok T:28.78 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:51 < echo:Unknown command: "9"
+10:14:51 < ok
+10:14:51 < ok T:28.78 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:52 > M105
+10:14:52 < Reporting endstop status
+10:14:52 < x_min: open
+10:14:52 < y_min: open
+10:14:52 < z_min: TRIGGERED
+10:14:52 > M119
+10:14:52 < ok
+10:14:52 > M105
+10:14:52 < ok T:28.72 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:53 < Reporting endstop status
+10:14:53 > M119
+10:14:53 < x_min: open
+10:14:53 < y_min: open
+10:14:53 < z_min: TRIGGERED
+10:14:53 > M105
+10:14:54 < ok
+10:14:54 < ok T:28.69 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:54 > M119
+10:14:54 < Reporting endstop status
+10:14:54 > M105
+10:14:54 < x_min: open
+10:14:54 < y_min: open
+10:14:54 < z_min: TRIGGERED
+10:14:55 > M119
+10:14:55 < ok
+10:14:55 < ok T:28.66 /0.00 B:26.79 /0.00 @:0 B@:0
+10:14:55 > M105
+10:14:56 < Reporting endstop status
+10:14:56 < x_min: open
+10:14:56 < y_min: open
+10:14:56 < z_min: TRIGGERED
+10:14:56 > M119
+10:14:56 > M105
+10:14:57 < ok
+10:14:57 < ok T:28.64 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:57 > M119
+10:14:57 < Reporting endstop status
+10:14:57 < x_min: open
+10:14:57 < y_min: open
+10:14:57 < z_min: TRIGGERED
+10:14:57 > M105
+10:14:58 < ok
+10:14:58 > M119
+10:14:58 < ok T:28.64 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:58 < echo:Unknown command: "9"
+10:14:58 < ok
+10:14:58 < ok T:28.64 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:58 < echo:Unknown command: "9"
+10:14:58 < ok
+10:14:58 < ok T:28.64 /0.00 B:26.82 /0.00 @:0 B@:0
+10:14:58 > M105
+10:14:58 < Reporting endstop status
+10:14:58 < x_min: open
+10:14:58 < y_min: open
+10:14:58 < z_min: TRIGGERED
+10:14:59 > M119
+10:14:59 < ok
+10:14:59 > M105
+10:14:59 < ok T:28.64 /0.00 B:26.79 /0.00 @:0 B@:0
+10:15:00 < Reporting endstop status
+10:15:00 > M119
+10:15:00 < x_min: open
+10:15:00 < y_min: open
+10:15:00 < z_min: TRIGGERED
+10:15:00 > M105
+10:15:01 < ok
+10:15:01 < ok T:28.64 /0.00 B:26.76 /0.00 @:0 B@:0
+10:15:01 > M119
+10:15:01 < Reporting endstop status
+10:15:01 > M105
+10:15:01 < x_min: open
+10:15:01 < y_min: open
+10:15:01 < z_min: TRIGGERED
+10:15:02 > M119
+10:15:02 < ok
+10:15:02 < ok T:28.64 /0.00 B:26.82 /0.00 @:0 B@:0
+10:15:02 > M105
+10:15:03 < Reporting endstop status
+10:15:03 < x_min: open
+10:15:03 < y_min: open
+10:15:03 < z_min: TRIGGERED
+10:15:03 > M119
+10:15:03 > M105
+10:15:03 < ok
+10:15:03 < ok T:28.64 /0.00 B:26.82 /0.00 @:0 B@:0
+10:15:04 > M119
+10:15:04 < Reporting endstop status
+10:15:04 < x_min: open
+10:15:04 < y_min: open
+10:15:04 < z_min: TRIGGERED
+10:15:04 > M105
+10:15:05 < ok
+10:15:05 > M119
+10:15:05 < ok T:28.61 /0.00 B:26.82 /0.00 @:0 B@:0
+10:15:05 < echo:Unknown command: "9"
+10:15:05 < ok
+10:15:05 < ok T:28.61 /0.00 B:26.82 /0.00 @:0 B@:0
+10:15:05 < echo:Unknown command: "9"
+10:15:05 < ok
+10:15:05 < ok T:28.61 /0.00 B:26.82 /0.00 @:0 B@:0
+10:15:05 > M105
+10:15:05 < Reporting endstop status
+10:15:05 < x_min: open
+10:15:05 < y_min: open
+10:15:05 < z_min: TRIGGERED
+10:15:06 > M119
+10:15:06 < ok
+10:15:06 > M105
+10:15:06 < ok T:28.49 /0.00 B:26.76 /0.00 @:0 B@:0
+10:15:07 < Reporting endstop status
+10:15:07 > M119
+10:15:07 < x_min: open
+10:15:07 < y_min: open
+10:15:07 < z_min: TRIGGERED
+10:15:07 > M105
+10:15:07 < ok
+10:15:07 < ok T:28.49 /0.00 B:26.82 /0.00 @:0 B@:0
+10:15:08 > M119
+10:15:08 < Reporting endstop status
+10:15:08 > M105
+10:15:08 < x_min: open
+10:15:08 < y_min: open
+10:15:08 < z_min: TRIGGERED
+10:15:09 > M119
+10:15:09 < ok
+10:15:09 < ok T:28.35 /0.00 B:26.76 /0.00 @:0 B@:0
+10:15:09 > M105
+10:15:09 < Reporting endstop status
+10:15:09 < x_min: open
+10:15:09 < y_min: open
+10:15:09 < z_min: TRIGGERED
+10:15:10 > M119
+10:15:10 > M105
+10:15:10 < ok
+10:15:10 < ok T:28.32 /0.00 B:26.73 /0.00 @:0 B@:0
+10:15:11 > M119
+10:15:11 < Reporting endstop status
+10:15:11 < x_min: open
+10:15:11 < y_min: open
+10:15:11 < z_min: TRIGGERED
+10:15:11 > M105
+10:15:12 < ok
+10:15:12 > M119
+10:15:12 < ok T:28.21 /0.00 B:26.79 /0.00 @:0 B@:0
+10:15:12 < echo:Unknown command: "9"
+10:15:12 < ok
+10:15:12 < ok T:28.21 /0.00 B:26.79 /0.00 @:0 B@:0
+10:15:12 < echo:Unknown command: "9"
+10:15:12 < ok
+10:15:12 < echo:Unknown command: "5"
+10:15:12 < ok
+10:15:12 > M105
+10:15:12 < Reporting endstop status
+10:15:12 < x_min: open
+10:15:12 < y_min: open
+10:15:12 < z_min: TRIGGERED
+10:15:13 > M119
+10:15:13 < ok
+10:15:13 > M105
+10:15:13 < ok T:28.21 /0.00 B:26.73 /0.00 @:0 B@:0
+10:15:13 < Reporting endstop status
+10:15:13 > M119
+10:15:13 < x_min: open
+10:15:13 < y_min: open
+10:15:13 < z_min: TRIGGERED
+10:15:14 > M105
+10:15:14 < ok
+10:15:14 < ok T:28.21 /0.00 B:26.70 /0.00 @:0 B@:0
+10:15:14 > M119
+10:15:15 < Reporting endstop status
+10:15:15 > M105
+10:15:15 < x_min: open
+10:15:15 < y_min: open
+10:15:15 < z_min: TRIGGERED
+10:15:15 > M119
+10:15:16 < ok
+10:15:16 < ok T:28.18 /0.00 B:26.76 /0.00 @:0 B@:0
+10:15:16 > M105
+10:15:16 < Reporting endstop status
+10:15:16 < x_min: open
+10:15:16 < y_min: open
+10:15:16 < z_min: TRIGGERED
+10:15:16 > M119
+10:15:17 > M105
+10:15:17 < ok
+10:15:17 < ok T:28.18 /0.00 B:26.79 /0.00 @:0 B@:0
+10:15:17 > M119
+10:15:18 < Reporting endstop status
+10:15:18 < x_min: open
+10:15:18 < y_min: open
+10:15:18 < z_min: TRIGGERED
+10:15:18 > M105
+10:15:18 < ok
+10:15:18 > M119
+10:15:18 < ok T:28.18 /0.00 B:26.68 /0.00 @:0 B@:0
+10:15:18 < echo:Unknown command: "9"
+10:15:18 < ok
+10:15:18 < ok T:28.18 /0.00 B:26.68 /0.00 @:0 B@:0
+10:15:18 < echo:Unknown command: "9"
+10:15:18 < ok
+10:15:18 < echo:Unknown command: "5"
+10:15:18 < ok
+10:15:19 > M105
+10:15:19 < Reporting endstop status
+10:15:19 < x_min: open
+10:15:19 < y_min: open
+10:15:19 < z_min: TRIGGERED
+10:15:19 > M119
+10:15:20 < ok
+10:15:20 > M105
+10:15:20 < ok T:28.18 /0.00 B:26.68 /0.00 @:0 B@:0
+10:15:20 < Reporting endstop status
+10:15:20 > M119
+10:15:20 < x_min: open
+10:15:20 < y_min: open
+10:15:20 < z_min: TRIGGERED
+10:15:21 > M105
+10:15:21 < ok
+10:15:21 < ok T:28.18 /0.00 B:26.70 /0.00 @:0 B@:0
+10:15:21 > M119
+10:15:22 < Reporting endstop status
+10:15:22 > M105
+10:15:22 < x_min: open
+10:15:22 < y_min: open
+10:15:22 < z_min: TRIGGERED
+10:15:22 > M119
+10:15:22 < ok
+10:15:22 < ok T:28.18 /0.00 B:26.73 /0.00 @:0 B@:0
+10:15:23 > M105
+10:15:23 < Reporting endstop status
+10:15:23 < x_min: open
+10:15:23 < y_min: open
+10:15:23 < z_min: TRIGGERED
+10:15:23 > M119
+10:15:24 > M105
+10:15:24 < ok
+10:15:24 < ok T:28.12 /0.00 B:26.56 /0.00 @:0 B@:0
+10:15:24 > M119
+10:15:24 < Reporting endstop status
+10:15:24 < x_min: open
+10:15:24 < y_min: open
+10:15:24 < z_min: TRIGGERED
+10:15:25 > M105
+10:15:25 < ok
+10:15:25 > M119
+10:15:25 < ok T:28.12 /0.00 B:26.68 /0.00 @:0 B@:0
+10:15:25 < echo:Unknown command: "9"
+10:15:25 < ok
+10:15:25 < ok T:28.12 /0.00 B:26.68 /0.00 @:0 B@:0
+10:15:25 < echo:Unknown command: "9"
+10:15:25 < ok
+10:15:25 < ok T:28.12 /0.00 B:26.68 /0.00 @:0 B@:0
+10:15:26 > M105
+10:15:26 < Reporting endstop status
+10:15:26 < x_min: open
+10:15:26 < y_min: open
+10:15:26 < z_min: TRIGGERED
+10:15:26 > M119
+10:15:27 < ok
+10:15:27 > M105
+10:15:27 < ok T:28.01 /0.00 B:26.68 /0.00 @:0 B@:0
+10:15:27 < Reporting endstop status
+10:15:27 > M119
+10:15:27 < x_min: open
+10:15:27 < y_min: open
+10:15:27 < z_min: TRIGGERED
+10:15:27 > M105
+10:15:28 < ok
+10:15:28 < ok T:28.01 /0.00 B:26.65 /0.00 @:0 B@:0
+10:15:28 > M119
+10:15:28 < Reporting endstop status
+10:15:28 > M105
+10:15:28 < x_min: open
+10:15:28 < y_min: open
+10:15:28 < z_min: TRIGGERED
+10:15:29 > M119
+10:15:29 < ok
+10:15:29 < ok T:28.04 /0.00 B:26.68 /0.00 @:0 B@:0
+10:15:29 > M105
+10:15:30 < Reporting endstop status
+10:15:30 < x_min: open
+10:15:30 < y_min: open
+10:15:30 < z_min: TRIGGERED
+10:15:30 > M119
+10:15:30 > M105
+10:15:31 < ok
+10:15:31 < ok T:28.01 /0.00 B:26.56 /0.00 @:0 B@:0
+10:15:31 > M119
+10:15:31 < Reporting endstop status
+10:15:31 < x_min: open
+10:15:31 < y_min: open
+10:15:31 < z_min: TRIGGERED
+10:15:31 > M105
+10:15:32 < ok
+10:15:32 > M119
+10:15:32 < ok T:27.87 /0.00 B:26.53 /0.00 @:0 B@:0
+10:15:32 < echo:Unknown command: "9"
+10:15:32 < ok
+10:15:32 < ok T:27.87 /0.00 B:26.53 /0.00 @:0 B@:0
+10:15:32 < echo:Unknown command: "9"
+10:15:32 < ok
+10:15:32 < ok T:27.87 /0.00 B:26.53 /0.00 @:0 B@:0
+10:15:32 > M105
+10:15:33 < Reporting endstop status
+10:15:33 < x_min: open
+10:15:33 < y_min: open
+10:15:33 < z_min: TRIGGERED
+10:15:33 > M119
+10:15:33 < ok
+10:15:33 > M105
+10:15:33 < ok T:27.87 /0.00 B:26.51 /0.00 @:0 B@:0
+10:15:34 < Reporting endstop status
+10:15:34 > M119
+10:15:34 < x_min: open
+10:15:34 < y_min: open
+10:15:34 < z_min: TRIGGERED
+10:15:34 > M105
+10:15:35 < ok
+10:15:35 < ok T:27.87 /0.00 B:26.56 /0.00 @:0 B@:0
+10:15:35 > M119
+10:15:35 < Reporting endstop status
+10:15:35 > M105
+10:15:35 < x_min: open
+10:15:35 < y_min: open
+10:15:35 < z_min: TRIGGERED
+10:15:36 > M119
+10:15:36 < ok
+10:15:36 < ok T:27.78 /0.00 B:26.62 /0.00 @:0 B@:0
+10:15:36 > M105
+10:15:37 < Reporting endstop status
+10:15:37 < x_min: open
+10:15:37 < y_min: open
+10:15:37 < z_min: TRIGGERED
+10:15:37 > M119
+10:15:37 > M105
+10:15:37 < ok
+10:15:37 < ok T:27.73 /0.00 B:26.51 /0.00 @:0 B@:0
+10:15:38 > M119
+10:15:38 < Reporting endstop status
+10:15:38 < x_min: open
+10:15:38 < y_min: open
+10:15:38 < z_min: TRIGGERED
+10:15:38 > M105
+10:15:39 < ok
+10:15:39 > M119
+10:15:39 < ok T:27.78 /0.00 B:26.53 /0.00 @:0 B@:0
+10:15:39 < echo:Unknown command: "9"
+10:15:39 < ok
+10:15:39 < ok T:27.78 /0.00 B:26.53 /0.00 @:0 B@:0
+10:15:39 < echo:Unknown command: "9"
+10:15:39 < ok
+10:15:39 < ok T:27.78 /0.00 B:26.53 /0.00 @:0 B@:0
+10:15:39 > M105
+10:15:39 < Reporting endstop status
+10:15:39 < x_min: open
+10:15:39 < y_min: open
+10:15:39 < z_min: TRIGGERED
+10:15:40 > M119
+10:15:40 < ok
+10:15:40 > M105
+10:15:40 < ok T:27.73 /0.00 B:26.53 /0.00 @:0 B@:0
+10:15:41 < Reporting endstop status
+10:15:41 > M119
+10:15:41 < x_min: open
+10:15:41 < y_min: open
+10:15:41 < z_min: TRIGGERED
+10:15:41 > M105
+10:15:41 < ok
+10:15:41 < ok T:27.73 /0.00 B:26.53 /0.00 @:0 B@:0
+10:15:42 > M119
+10:15:42 < Reporting endstop status
+10:15:42 > M105
+10:15:42 < x_min: open
+10:15:42 < y_min: open
+10:15:42 < z_min: TRIGGERED
+10:15:43 > M119
+10:15:43 < ok
+10:15:43 < ok T:27.73 /0.00 B:26.45 /0.00 @:0 B@:0
+10:15:43 > M105
+10:15:43 < Reporting endstop status
+10:15:43 < x_min: open
+10:15:43 < y_min: open
+10:15:43 < z_min: TRIGGERED
+10:15:44 > M119
+10:15:44 > M105
+10:15:44 < ok
+10:15:44 < ok T:27.73 /0.00 B:26.45 /0.00 @:0 B@:0
+10:15:45 > M119
+10:15:45 < Reporting endstop status
+10:15:45 < x_min: open
+10:15:45 < y_min: open
+10:15:45 < z_min: TRIGGERED
+10:15:45 > M105
+10:15:46 < ok
+10:15:46 > M119
+10:15:46 < ok T:27.73 /0.00 B:26.45 /0.00 @:0 B@:0
+10:15:46 < echo:Unknown command: "9"
+10:15:46 < ok
+10:15:46 < ok T:27.73 /0.00 B:26.45 /0.00 @:0 B@:0
+10:15:46 < echo:Unknown command: "9"
+10:15:46 < ok
+10:15:46 < ok T:27.73 /0.00 B:26.45 /0.00 @:0 B@:0
+10:15:46 > M105
+10:15:46 < Reporting endstop status
+10:15:46 < x_min: open
+10:15:46 < y_min: open
+10:15:46 < z_min: TRIGGERED
+10:15:47 > M119
+10:15:47 < ok
+10:15:47 > M105
+10:15:47 < ok T:27.73 /0.00 B:26.48 /0.00 @:0 B@:0
+10:15:47 < Reporting endstop status
+10:15:47 > M119
+10:15:47 < x_min: open
+10:15:47 < y_min: open
+10:15:47 < z_min: TRIGGERED
+10:15:48 > M105
+10:15:48 < ok
+10:15:48 < ok T:27.73 /0.00 B:26.42 /0.00 @:0 B@:0
+10:15:48 > M119
+10:15:49 < Reporting endstop status
+10:15:49 > M105
+10:15:49 < x_min: open
+10:15:49 < y_min: open
+10:15:49 < z_min: TRIGGERED
+10:15:49 > M119
+10:15:50 < ok
+10:15:50 < ok T:27.67 /0.00 B:26.51 /0.00 @:0 B@:0
+10:15:50 > M105
+10:15:50 < Reporting endstop status
+10:15:50 < x_min: open
+10:15:50 < y_min: open
+10:15:50 < z_min: TRIGGERED
+10:15:50 > M119
+10:15:51 > M105
+10:15:51 < ok
+10:15:51 < ok T:27.67 /0.00 B:26.42 /0.00 @:0 B@:0
+10:15:51 > M119
+10:15:52 < Reporting endstop status
+10:15:52 < x_min: open
+10:15:52 < y_min: open
+10:15:52 < z_min: TRIGGERED
+10:15:52 > M105
+10:15:52 < ok
+10:15:52 > M119
+10:15:52 < ok T:27.73 /0.00 B:26.39 /0.00 @:0 B@:0
+10:15:52 < echo:Unknown command: "9"
+10:15:52 < ok
+10:15:52 < ok T:27.73 /0.00 B:26.39 /0.00 @:0 B@:0
+10:15:52 < echo:Unknown command: "9"
+10:15:52 < ok
+10:15:52 < ok T:27.73 /0.00 B:26.39 /0.00 @:0 B@:0
+10:15:53 > M105
+10:15:53 < Reporting endstop status
+10:15:53 < x_min: open
+10:15:53 < y_min: open
+10:15:53 < z_min: TRIGGERED
+10:15:53 > M119
+10:15:54 < ok
+10:15:54 > M105
+10:15:54 < ok T:27.61 /0.00 B:26.39 /0.00 @:0 B@:0
+10:15:54 < Reporting endstop status
+10:15:54 > M119
+10:15:54 < x_min: open
+10:15:54 < y_min: open
+10:15:54 < z_min: TRIGGERED
+10:15:55 > M105
+10:15:55 < ok
+10:15:55 < ok T:27.64 /0.00 B:26.36 /0.00 @:0 B@:0
+10:15:55 > M119
+10:15:56 < Reporting endstop status
+10:15:56 > M105
+10:15:56 < x_min: open
+10:15:56 < y_min: open
+10:15:56 < z_min: TRIGGERED
+10:15:56 > M119
+10:15:56 < ok
+10:15:56 < ok T:27.67 /0.00 B:26.39 /0.00 @:0 B@:0
+10:15:57 > M105
+10:15:57 < Reporting endstop status
+10:15:57 < x_min: open
+10:15:57 < y_min: open
+10:15:57 < z_min: TRIGGERED
+10:15:57 > M119
+10:15:58 > M105
+10:15:58 < ok
+10:15:58 < ok T:27.53 /0.00 B:26.42 /0.00 @:0 B@:0
+10:15:58 > M119
+10:15:58 < Reporting endstop status
+10:15:58 < x_min: open
+10:15:58 < y_min: open
+10:15:58 < z_min: TRIGGERED
+10:15:59 > M105
+10:15:59 < ok
+10:15:59 > M119
+10:15:59 < ok T:27.59 /0.00 B:26.39 /0.00 @:0 B@:0
+10:15:59 < echo:Unknown command: "9"
+10:15:59 < ok
+10:15:59 < ok T:27.59 /0.00 B:26.39 /0.00 @:0 B@:0
+10:15:59 < echo:Unknown command: "9"
+10:15:59 < ok
+10:15:59 < ok T:27.59 /0.00 B:26.39 /0.00 @:0 B@:0
+10:16:00 > M105
+10:16:00 < Reporting endstop status
+10:16:00 < x_min: open
+10:16:00 < y_min: open
+10:16:00 < z_min: TRIGGERED
+10:16:00 > M119
+10:16:01 < ok
+10:16:01 > M105
+10:16:01 < ok T:27.36 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:01 < Reporting endstop status
+10:16:01 > M119
+10:16:01 < x_min: open
+10:16:01 < y_min: open
+10:16:01 < z_min: TRIGGERED
+10:16:02 > M105
+10:16:02 < ok
+10:16:02 < ok T:27.39 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:02 > M119
+10:16:02 < Reporting endstop status
+10:16:02 > M105
+10:16:02 < x_min: open
+10:16:02 < y_min: open
+10:16:02 < z_min: TRIGGERED
+10:16:03 > M119
+10:16:03 < ok
+10:16:03 < ok T:27.39 /0.00 B:26.39 /0.00 @:0 B@:0
+10:16:03 > M105
+10:16:04 < Reporting endstop status
+10:16:04 < x_min: open
+10:16:04 < y_min: open
+10:16:04 < z_min: TRIGGERED
+10:16:04 > M119
+10:16:04 > M105
+10:16:05 < ok
+10:16:05 < ok T:27.36 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:05 > M119
+10:16:05 < Reporting endstop status
+10:16:05 < x_min: open
+10:16:05 < y_min: open
+10:16:05 < z_min: TRIGGERED
+10:16:05 > M105
+10:16:06 < ok
+10:16:06 > M119
+10:16:06 < ok T:27.33 /0.00 B:26.39 /0.00 @:0 B@:0
+10:16:06 < echo:Unknown command: "9"
+10:16:06 < ok
+10:16:06 < ok T:27.33 /0.00 B:26.39 /0.00 @:0 B@:0
+10:16:06 < echo:Unknown command: "9"
+10:16:06 < ok
+10:16:06 < ok T:27.33 /0.00 B:26.39 /0.00 @:0 B@:0
+10:16:06 > M105
+10:16:07 < Reporting endstop status
+10:16:07 < x_min: open
+10:16:07 < y_min: open
+10:16:07 < z_min: TRIGGERED
+10:16:07 > M119
+10:16:07 < ok
+10:16:07 > M105
+10:16:07 < ok T:27.33 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:08 < Reporting endstop status
+10:16:08 > M119
+10:16:08 < x_min: open
+10:16:08 < y_min: open
+10:16:08 < z_min: TRIGGERED
+10:16:08 > M105
+10:16:09 < ok
+10:16:09 < ok T:27.27 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:09 > M119
+10:16:09 < Reporting endstop status
+10:16:09 > M105
+10:16:09 < x_min: open
+10:16:09 < y_min: open
+10:16:09 < z_min: TRIGGERED
+10:16:10 > M119
+10:16:10 < ok
+10:16:10 < ok T:27.27 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:10 > M105
+10:16:11 < Reporting endstop status
+10:16:11 < x_min: open
+10:16:11 < y_min: open
+10:16:11 < z_min: TRIGGERED
+10:16:11 > M119
+10:16:11 > M105
+10:16:11 < ok
+10:16:11 < ok T:27.27 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:12 > M119
+10:16:12 < Reporting endstop status
+10:16:12 < x_min: open
+10:16:12 < y_min: open
+10:16:12 < z_min: TRIGGERED
+10:16:12 > M105
+10:16:13 < ok
+10:16:13 > M119
+10:16:13 < ok T:27.27 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:13 < echo:Unknown command: "9"
+10:16:13 < ok
+10:16:13 < ok T:27.27 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:13 < echo:Unknown command: "9"
+10:16:13 < ok
+10:16:13 < ok T:27.27 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:13 > M105
+10:16:13 < Reporting endstop status
+10:16:13 < x_min: open
+10:16:13 < y_min: open
+10:16:13 < z_min: TRIGGERED
+10:16:14 > M119
+10:16:14 < ok
+10:16:14 > M105
+10:16:14 < ok T:27.27 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:15 < Reporting endstop status
+10:16:15 > M119
+10:16:15 < x_min: open
+10:16:15 < y_min: open
+10:16:15 < z_min: TRIGGERED
+10:16:15 > M105
+10:16:16 < ok
+10:16:16 < ok T:27.27 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:16 > M119
+10:16:16 < Reporting endstop status
+10:16:16 > M105
+10:16:16 < x_min: open
+10:16:16 < y_min: open
+10:16:16 < z_min: TRIGGERED
+10:16:17 > M119
+10:16:17 < ok
+10:16:17 < ok T:27.27 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:17 > M105
+10:16:17 < Reporting endstop status
+10:16:17 < x_min: open
+10:16:17 < y_min: open
+10:16:17 < z_min: TRIGGERED
+10:16:18 > M119
+10:16:18 > M105
+10:16:18 < ok
+10:16:18 < ok T:27.27 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:19 > M119
+10:16:19 < Reporting endstop status
+10:16:19 < x_min: open
+10:16:19 < y_min: open
+10:16:19 < z_min: TRIGGERED
+10:16:19 > M105
+10:16:20 < ok
+10:16:20 > M119
+10:16:20 < ok T:27.27 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:20 < echo:Unknown command: "9"
+10:16:20 < ok
+10:16:20 < ok T:27.27 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:20 < echo:Unknown command: "9"
+10:16:20 < ok
+10:16:20 < ok T:27.27 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:20 > M105
+10:16:20 < Reporting endstop status
+10:16:20 < x_min: open
+10:16:20 < y_min: open
+10:16:20 < z_min: TRIGGERED
+10:16:21 > M119
+10:16:21 < ok
+10:16:21 > M105
+10:16:21 < ok T:27.27 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:22 < Reporting endstop status
+10:16:22 > M119
+10:16:22 < x_min: open
+10:16:22 < y_min: open
+10:16:22 < z_min: TRIGGERED
+10:16:22 > M105
+10:16:22 < ok
+10:16:22 < ok T:27.27 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:23 > M119
+10:16:23 < Reporting endstop status
+10:16:23 > M105
+10:16:23 < x_min: open
+10:16:23 < y_min: open
+10:16:23 < z_min: TRIGGERED
+10:16:24 > M119
+10:16:24 < ok
+10:16:24 < ok T:27.27 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:24 > M105
+10:16:24 < Reporting endstop status
+10:16:24 < x_min: open
+10:16:24 < y_min: open
+10:16:24 < z_min: TRIGGERED
+10:16:24 > M119
+10:16:25 > M105
+10:16:25 < ok
+10:16:25 < ok T:27.24 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:25 > M119
+10:16:26 < Reporting endstop status
+10:16:26 < x_min: open
+10:16:26 < y_min: open
+10:16:26 < z_min: TRIGGERED
+10:16:26 > M105
+10:16:26 < ok
+10:16:26 > M119
+10:16:26 < ok T:27.22 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:26 < echo:Unknown command: "9"
+10:16:26 < ok
+10:16:26 < ok T:27.22 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:26 < echo:Unknown command: "9"
+10:16:26 < ok
+10:16:26 < ok T:27.22 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:27 > M105
+10:16:27 < Reporting endstop status
+10:16:27 < x_min: open
+10:16:27 < y_min: open
+10:16:27 < z_min: TRIGGERED
+10:16:27 > M119
+10:16:28 < ok
+10:16:28 > M105
+10:16:28 < ok T:27.22 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:28 < Reporting endstop status
+10:16:28 > M119
+10:16:28 < x_min: open
+10:16:28 < y_min: open
+10:16:28 < z_min: TRIGGERED
+10:16:29 > M105
+10:16:29 < ok
+10:16:29 < ok T:27.27 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:29 > M119
+10:16:30 < Reporting endstop status
+10:16:30 > M105
+10:16:30 < x_min: open
+10:16:30 < y_min: open
+10:16:30 < z_min: TRIGGERED
+10:16:30 > M119
+10:16:30 < ok
+10:16:31 < ok T:27.27 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:31 > M105
+10:16:31 < Reporting endstop status
+10:16:31 < x_min: open
+10:16:31 < y_min: open
+10:16:31 < z_min: TRIGGERED
+10:16:31 > M119
+10:16:32 > M105
+10:16:32 < ok
+10:16:32 < ok T:27.13 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:32 > M119
+10:16:32 < Reporting endstop status
+10:16:32 < x_min: open
+10:16:32 < y_min: open
+10:16:32 < z_min: TRIGGERED
+10:16:33 > M105
+10:16:33 < ok
+10:16:33 > M119
+10:16:33 < ok T:27.10 /0.00 B:26.34 /0.00 @:0 B@:0
+10:16:33 < echo:Unknown command: "9"
+10:16:33 < ok
+10:16:33 < ok T:27.10 /0.00 B:26.34 /0.00 @:0 B@:0
+10:16:33 < echo:Unknown command: "9"
+10:16:33 < ok
+10:16:33 < ok T:27.10 /0.00 B:26.34 /0.00 @:0 B@:0
+10:16:34 > M105
+10:16:34 < Reporting endstop status
+10:16:34 < x_min: open
+10:16:34 < y_min: open
+10:16:34 < z_min: TRIGGERED
+10:16:34 > M119
+10:16:35 < ok
+10:16:35 > M105
+10:16:35 < ok T:27.07 /0.00 B:26.34 /0.00 @:0 B@:0
+10:16:35 < Reporting endstop status
+10:16:35 > M119
+10:16:35 < x_min: open
+10:16:35 < y_min: open
+10:16:35 < z_min: TRIGGERED
+10:16:36 > M105
+10:16:36 < ok
+10:16:36 < ok T:27.19 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:36 > M119
+10:16:37 < Reporting endstop status
+10:16:37 > M105
+10:16:37 < x_min: open
+10:16:37 < y_min: open
+10:16:37 < z_min: TRIGGERED
+10:16:37 > M119
+10:16:37 < ok
+10:16:37 < ok T:26.96 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:38 > M105
+10:16:38 < Reporting endstop status
+10:16:38 < x_min: open
+10:16:38 < y_min: open
+10:16:38 < z_min: TRIGGERED
+10:16:38 > M119
+10:16:38 > M105
+10:16:39 < ok
+10:16:39 < ok T:26.96 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:39 > M119
+10:16:39 < Reporting endstop status
+10:16:39 < x_min: open
+10:16:39 < y_min: open
+10:16:39 < z_min: TRIGGERED
+10:16:39 > M105
+10:16:40 < ok
+10:16:40 > M119
+10:16:40 < ok T:27.02 /0.00 B:26.34 /0.00 @:0 B@:0
+10:16:40 < echo:Unknown command: "9"
+10:16:40 < ok
+10:16:40 < ok T:27.02 /0.00 B:26.34 /0.00 @:0 B@:0
+10:16:40 < echo:Unknown command: "9"
+10:16:40 < ok
+10:16:40 < ok T:27.02 /0.00 B:26.34 /0.00 @:0 B@:0
+10:16:40 > M105
+10:16:41 < Reporting endstop status
+10:16:41 < x_min: open
+10:16:41 < y_min: open
+10:16:41 < z_min: TRIGGERED
+10:16:41 > M119
+10:16:41 < ok
+10:16:41 > M105
+10:16:41 < ok T:27.02 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:42 < Reporting endstop status
+10:16:42 > M119
+10:16:42 < x_min: open
+10:16:42 < y_min: open
+10:16:42 < z_min: TRIGGERED
+10:16:42 > M105
+10:16:43 < ok
+10:16:43 < ok T:26.93 /0.00 B:26.34 /0.00 @:0 B@:0
+10:16:43 > M119
+10:16:43 < Reporting endstop status
+10:16:43 > M105
+10:16:43 < x_min: open
+10:16:43 < y_min: open
+10:16:43 < z_min: TRIGGERED
+10:16:44 > M119
+10:16:44 < ok
+10:16:44 < ok T:26.82 /0.00 B:26.36 /0.00 @:0 B@:0
+10:16:44 > M105
+10:16:45 < Reporting endstop status
+10:16:45 < x_min: open
+10:16:45 < y_min: open
+10:16:45 < z_min: TRIGGERED
+10:16:45 > M119
+10:16:45 > M105
+10:16:46 < ok
+10:16:46 < ok T:26.90 /0.00 B:26.31 /0.00 @:0 B@:0
+10:16:46 > M119
+10:16:46 < Reporting endstop status
+10:16:46 < x_min: open
+10:16:46 < y_min: open
+10:16:46 < z_min: TRIGGERED
+10:16:46 > M105
+10:16:47 < ok
+10:16:47 > M119
+10:16:47 < ok T:26.82 /0.00 B:26.34 /0.00 @:0 B@:0
+10:16:47 < echo:Unknown command: "9"
+10:16:47 < ok
+10:16:47 < ok T:26.82 /0.00 B:26.34 /0.00 @:0 B@:0
+10:16:47 < echo:Unknown command: "9"
+10:16:47 < ok
+10:16:47 < ok T:26.82 /0.00 B:26.34 /0.00 @:0 B@:0
+10:16:47 > M105
+10:16:47 < Reporting endstop status
+10:16:47 < x_min: open
+10:16:47 < y_min: open
+10:16:47 < z_min: TRIGGERED
+10:16:48 > M119
+10:16:48 < ok
+10:16:48 > M105
+10:16:48 < ok T:26.82 /0.00 B:26.34 /0.00 @:0 B@:0
+10:16:49 < Reporting endstop status
+10:16:49 > M119
+10:16:49 < x_min: open
+10:16:49 < y_min: open
+10:16:49 < z_min: TRIGGERED
+10:16:49 > M105
+10:16:50 < ok
+10:16:50 < ok T:26.82 /0.00 B:26.28 /0.00 @:0 B@:0
+10:16:50 > M119
+10:16:50 < Reporting endstop status
+10:16:50 > M105
+10:16:50 < x_min: open
+10:16:50 < y_min: open
+10:16:50 < z_min: TRIGGERED
+10:16:51 > M119
+10:16:51 < ok
+10:16:51 < ok T:26.82 /0.00 B:26.31 /0.00 @:0 B@:0
+10:16:51 > M105
+10:16:52 < Reporting endstop status
+10:16:52 < x_min: open
+10:16:52 < y_min: open
+10:16:52 < z_min: TRIGGERED
+10:16:52 > M119
+10:16:52 > M105
+10:16:52 < ok
+10:16:52 < ok T:26.82 /0.00 B:26.31 /0.00 @:0 B@:0
+10:16:53 > M119
+10:16:53 < Reporting endstop status
+10:16:53 < x_min: open
+10:16:53 < y_min: open
+10:16:53 < z_min: TRIGGERED
+10:16:53 > M105
+10:16:54 < ok
+10:16:54 > M119
+10:16:54 < ok T:26.82 /0.00 B:26.25 /0.00 @:0 B@:0
+10:16:54 < echo:Unknown command: "9"
+10:16:54 < ok
+10:16:54 < ok T:26.82 /0.00 B:26.25 /0.00 @:0 B@:0
+10:16:54 < echo:Unknown command: "9"
+10:16:54 < ok
+10:16:54 < ok T:26.82 /0.00 B:26.25 /0.00 @:0 B@:0
+10:16:54 > M105
+10:16:54 < Reporting endstop status
+10:16:54 < x_min: open
+10:16:54 < y_min: open
+10:16:54 < z_min: TRIGGERED
+10:16:55 > M119
+10:16:55 < ok
+10:16:55 > M105
+10:16:55 < ok T:26.82 /0.00 B:26.16 /0.00 @:0 B@:0
+10:16:56 < Reporting endstop status
+10:16:56 > M119
+10:16:56 < x_min: open
+10:16:56 < y_min: open
+10:16:56 < z_min: TRIGGERED
+10:16:56 > M105
+10:16:56 < ok
+10:16:56 < ok T:26.82 /0.00 B:26.22 /0.00 @:0 B@:0
+10:16:57 > M119
+10:16:57 < Reporting endstop status
+10:16:57 > M105
+10:16:57 < x_min: open
+10:16:57 < y_min: open
+10:16:57 < z_min: TRIGGERED
+10:16:58 > M119
+10:16:58 < ok
+10:16:58 < ok T:26.82 /0.00 B:26.25 /0.00 @:0 B@:0
+10:16:58 > M105
+10:16:58 < Reporting endstop status
+10:16:58 < x_min: open
+10:16:58 < y_min: open
+10:16:58 < z_min: TRIGGERED
+10:16:59 > M119
+10:16:59 > M105
+10:16:59 < ok
+10:16:59 < ok T:26.82 /0.00 B:26.28 /0.00 @:0 B@:0
+10:17:00 > M119
+10:17:00 < Reporting endstop status
+10:17:00 < x_min: open
+10:17:00 < y_min: open
+10:17:00 < z_min: TRIGGERED
+10:17:00 > M105
+10:17:00 < ok
+10:17:00 > M119
+10:17:00 < ok T:26.82 /0.00 B:26.16 /0.00 @:0 B@:0
+10:17:01 < echo:Unknown command: "9"
+10:17:01 < ok
+10:17:01 < ok T:26.82 /0.00 B:26.16 /0.00 @:0 B@:0
+10:17:01 < echo:Unknown command: "9"
+10:17:01 < ok
+10:17:01 < ok T:26.82 /0.00 B:26.16 /0.00 @:0 B@:0
+10:17:01 > M105
+10:17:01 < Reporting endstop status
+10:17:01 < x_min: open
+10:17:01 < y_min: open
+10:17:01 < z_min: TRIGGERED
+10:17:01 > M119
+10:17:02 < ok
+10:17:02 > M105
+10:17:02 < ok T:26.82 /0.00 B:26.28 /0.00 @:0 B@:0
+10:17:02 < Reporting endstop status
+10:17:02 > M119
+10:17:02 < x_min: open
+10:17:02 < y_min: open
+10:17:02 < z_min: TRIGGERED
+10:17:03 > M105
+10:17:03 < ok
+10:17:03 < ok T:26.79 /0.00 B:26.22 /0.00 @:0 B@:0
+10:17:03 > M119
+10:17:04 < Reporting endstop status
+10:17:04 > M105
+10:17:04 < x_min: open
+10:17:04 < y_min: open
+10:17:04 < z_min: TRIGGERED
+10:17:04 > M119
+10:17:05 < ok
+10:17:05 < ok T:26.82 /0.00 B:26.19 /0.00 @:0 B@:0
+10:17:05 > M105
+10:17:05 < Reporting endstop status
+10:17:05 < x_min: open
+10:17:05 < y_min: open
+10:17:05 < z_min: TRIGGERED
+10:17:05 > M119
+10:17:06 > M105
+10:17:06 < ok
+10:17:06 < ok T:26.79 /0.00 B:26.16 /0.00 @:0 B@:0
+10:17:06 > M119
+10:17:06 < Reporting endstop status
+10:17:06 < x_min: open
+10:17:06 < y_min: open
+10:17:06 < z_min: TRIGGERED
+10:17:07 > M105
+10:17:07 < ok
+10:17:07 > M119
+10:17:07 < ok T:26.82 /0.00 B:26.05 /0.00 @:0 B@:0
+10:17:07 < echo:Unknown command: "9"
+10:17:07 < ok
+10:17:07 < ok T:26.82 /0.00 B:26.05 /0.00 @:0 B@:0
+10:17:07 < echo:Unknown command: "9"
+10:17:07 < ok
+10:17:07 < ok T:26.82 /0.00 B:26.05 /0.00 @:0 B@:0
+10:17:08 > M105
+10:17:08 < Reporting endstop status
+10:17:08 < x_min: open
+10:17:08 < y_min: open
+10:17:08 < z_min: TRIGGERED
+10:17:08 > M119
+10:17:09 < ok
+10:17:09 > M105
+10:17:09 < ok T:26.79 /0.00 B:26.11 /0.00 @:0 B@:0
+10:17:09 < Reporting endstop status
+10:17:09 > M119
+10:17:09 < x_min: open
+10:17:09 < y_min: open
+10:17:09 < z_min: TRIGGERED
+10:17:10 > M105
+10:17:10 < ok
+10:17:10 < ok T:26.79 /0.00 B:26.16 /0.00 @:0 B@:0
+10:17:10 > M119
+10:17:11 < Reporting endstop status
+10:17:11 > M105
+10:17:11 < x_min: open
+10:17:11 < y_min: open
+10:17:11 < z_min: TRIGGERED
+10:17:11 > M119
+10:17:11 < ok
+10:17:11 < ok T:26.79 /0.00 B:26.11 /0.00 @:0 B@:0
+10:17:12 > M105
+10:17:12 < Reporting endstop status
+10:17:12 < x_min: open
+10:17:12 < y_min: open
+10:17:12 < z_min: TRIGGERED
+10:17:12 > M119
+10:17:13 > M105
+10:17:13 < ok
+10:17:13 < ok T:26.73 /0.00 B:26.14 /0.00 @:0 B@:0
+10:17:13 > M119
+10:17:13 < Reporting endstop status
+10:17:13 < x_min: open
+10:17:13 < y_min: open
+10:17:13 < z_min: TRIGGERED
+10:17:14 > M105
+10:17:14 < ok
+10:17:14 > M119
+10:17:14 < ok T:26.76 /0.00 B:25.99 /0.00 @:0 B@:0
+10:17:14 < echo:Unknown command: "9"
+10:17:14 < ok
+10:17:14 < ok T:26.76 /0.00 B:25.99 /0.00 @:0 B@:0
+10:17:14 < echo:Unknown command: "9"
+10:17:14 < ok
+10:17:14 < ok T:26.76 /0.00 B:25.99 /0.00 @:0 B@:0
+10:17:15 > M105
+10:17:15 < Reporting endstop status
+10:17:15 < x_min: open
+10:17:15 < y_min: open
+10:17:15 < z_min: TRIGGERED
+10:17:15 > M119
+10:17:15 < ok
+10:17:15 > M105
+10:17:15 < ok T:26.76 /0.00 B:26.14 /0.00 @:0 B@:0
+10:17:16 < Reporting endstop status
+10:17:16 > M119
+10:17:16 < x_min: open
+10:17:16 < y_min: open
+10:17:16 < z_min: TRIGGERED
+10:17:16 > M105
+10:17:17 < ok
+10:17:17 < ok T:26.70 /0.00 B:26.05 /0.00 @:0 B@:0
+10:17:17 > M119
+10:17:17 < Reporting endstop status
+10:17:17 > M105
+10:17:17 < x_min: open
+10:17:17 < y_min: open
+10:17:17 < z_min: TRIGGERED
+10:17:18 > M119
+10:17:18 < ok
+10:17:18 < ok T:26.65 /0.00 B:25.99 /0.00 @:0 B@:0
+10:17:18 > M105
+10:17:19 < Reporting endstop status
+10:17:19 < x_min: open
+10:17:19 < y_min: open
+10:17:19 < z_min: TRIGGERED
+10:17:19 > M119
+10:17:19 > M105
+10:17:20 < ok
+10:17:20 < ok T:26.76 /0.00 B:26.05 /0.00 @:0 B@:0
+10:17:20 > M119
+10:17:20 < Reporting endstop status
+10:17:20 < x_min: open
+10:17:20 < y_min: open
+10:17:20 < z_min: TRIGGERED
+10:17:20 > M105
+10:17:21 < ok
+10:17:21 > M119
+10:17:21 < ok T:26.62 /0.00 B:26.05 /0.00 @:0 B@:0
+10:17:21 < echo:Unknown command: "9"
+10:17:21 < ok
+10:17:21 < ok T:26.62 /0.00 B:26.05 /0.00 @:0 B@:0
+10:17:21 < echo:Unknown command: "9"
+10:17:21 < ok
+10:17:21 < ok T:26.62 /0.00 B:26.05 /0.00 @:0 B@:0
+10:17:21 > M105
+10:17:21 < Reporting endstop status
+10:17:21 < x_min: open
+10:17:21 < y_min: open
+10:17:21 < z_min: TRIGGERED
+10:17:22 > M119
+10:17:22 < ok
+10:17:22 > M105
+10:17:22 < ok T:26.59 /0.00 B:26.02 /0.00 @:0 B@:0
+10:17:23 < Reporting endstop status
+10:17:23 > M119
+10:17:23 < x_min: open
+10:17:23 < y_min: open
+10:17:23 < z_min: TRIGGERED
+10:17:23 > M105
+10:17:24 < ok
+10:17:24 < ok T:26.51 /0.00 B:26.02 /0.00 @:0 B@:0
+10:17:24 > M119
+10:17:24 < Reporting endstop status
+10:17:24 > M105
+10:17:24 < x_min: open
+10:17:24 < y_min: open
+10:17:24 < z_min: TRIGGERED
+10:17:25 > M119
+10:17:25 < ok
+10:17:25 < ok T:26.59 /0.00 B:25.99 /0.00 @:0 B@:0
+10:17:25 > M105
+10:17:26 < Reporting endstop status
+10:17:26 < x_min: open
+10:17:26 < y_min: open
+10:17:26 < z_min: TRIGGERED
+10:17:26 > M119
+10:17:26 > M105
+10:17:26 < ok
+10:17:26 < ok T:26.48 /0.00 B:25.94 /0.00 @:0 B@:0
+10:17:27 > M119
+10:17:27 < Reporting endstop status
+10:17:27 < x_min: open
+10:17:27 < y_min: open
+10:17:27 < z_min: TRIGGERED
+10:17:27 > M105
+10:17:28 < ok
+10:17:28 > M119
+10:17:28 < ok T:26.53 /0.00 B:26.02 /0.00 @:0 B@:0
+10:17:28 < echo:Unknown command: "9"
+10:17:28 < ok
+10:17:28 < ok T:26.53 /0.00 B:26.02 /0.00 @:0 B@:0
+10:17:28 < echo:Unknown command: "9"
+10:17:28 < ok
+10:17:28 < ok T:26.53 /0.00 B:26.02 /0.00 @:0 B@:0
+10:17:28 > M105
+10:17:28 < Reporting endstop status
+10:17:28 < x_min: open
+10:17:28 < y_min: open
+10:17:28 < z_min: TRIGGERED
+10:17:29 > M119
+10:17:29 < ok
+10:17:29 > M105
+10:17:29 < ok T:26.48 /0.00 B:25.94 /0.00 @:0 B@:0
+10:17:30 < Reporting endstop status
+10:17:30 > M119
+10:17:30 < x_min: open
+10:17:30 < y_min: open
+10:17:30 < z_min: TRIGGERED
+10:17:30 > M105
+10:17:30 < ok
+10:17:30 < ok T:26.42 /0.00 B:25.99 /0.00 @:0 B@:0
+10:17:31 > M119
+10:17:31 < Reporting endstop status
+10:17:31 > M105
+10:17:31 < x_min: open
+10:17:31 < y_min: open
+10:17:31 < z_min: TRIGGERED
+10:17:32 > M119
+10:17:32 < ok
+10:17:32 < ok T:26.39 /0.00 B:25.97 /0.00 @:0 B@:0
+10:17:32 > M105
+10:17:32 < Reporting endstop status
+10:17:32 < x_min: open
+10:17:32 < y_min: open
+10:17:32 < z_min: TRIGGERED
+10:17:33 > M119
+10:17:33 > M105
+10:17:33 < ok
+10:17:33 < ok T:26.36 /0.00 B:25.94 /0.00 @:0 B@:0
+10:17:34 > M119
+10:17:34 < Reporting endstop status
+10:17:34 < x_min: open
+10:17:34 < y_min: open
+10:17:34 < z_min: TRIGGERED
+10:17:34 > M105
+10:17:35 < ok
+10:17:35 > M119
+10:17:35 < ok T:26.39 /0.00 B:25.97 /0.00 @:0 B@:0
+10:17:35 < echo:Unknown command: "9"
+10:17:35 < ok
+10:17:35 < ok T:26.39 /0.00 B:25.97 /0.00 @:0 B@:0
+10:17:35 < echo:Unknown command: "9"
+10:17:35 < ok
+10:17:35 < ok T:26.39 /0.00 B:25.97 /0.00 @:0 B@:0
+10:17:35 > M105
+10:17:35 < Reporting endstop status
+10:17:35 < x_min: open
+10:17:35 < y_min: open
+10:17:35 < z_min: TRIGGERED
+10:17:35 > M119
+10:17:36 < ok
+10:17:36 > M105
+10:17:36 < ok T:26.36 /0.00 B:25.97 /0.00 @:0 B@:0
+10:17:36 < Reporting endstop status
+10:17:36 > M119
+10:17:36 < x_min: open
+10:17:36 < y_min: open
+10:17:36 < z_min: TRIGGERED
+10:17:37 > M105
+10:17:37 < ok
+10:17:37 < ok T:26.36 /0.00 B:26.02 /0.00 @:0 B@:0
+10:17:37 > M119
+10:17:38 < Reporting endstop status
+10:17:38 > M105
+10:17:38 < x_min: open
+10:17:38 < y_min: open
+10:17:38 < z_min: TRIGGERED
+10:17:38 > M119
+10:17:39 < ok
+10:17:39 < ok T:26.36 /0.00 B:26.02 /0.00 @:0 B@:0
+10:17:39 > M105
+10:17:39 < Reporting endstop status
+10:17:39 < x_min: open
+10:17:39 < y_min: open
+10:17:39 < z_min: TRIGGERED
+10:17:39 > M119
+10:17:40 > M105
+10:17:40 < ok
+10:17:40 < ok T:26.36 /0.00 B:25.94 /0.00 @:0 B@:0
+10:17:40 > M119
+10:17:41 < Reporting endstop status
+10:17:41 < x_min: open
+10:17:41 < y_min: open
+10:17:41 < z_min: TRIGGERED
+10:17:41 > M105
+10:17:41 < ok
+10:17:41 > M119
+10:17:41 < ok T:26.36 /0.00 B:25.97 /0.00 @:0 B@:0
+10:17:41 < echo:Unknown command: "9"
+10:17:41 < ok
+10:17:41 < ok T:26.36 /0.00 B:25.91 /0.00 @:0 B@:0
+10:17:41 < echo:Unknown command: "9"
+10:17:41 < ok
+10:17:41 < ok T:26.36 /0.00 B:25.91 /0.00 @:0 B@:0
+10:17:42 > M105
+10:17:42 < Reporting endstop status
+10:17:42 < x_min: open
+10:17:42 < y_min: open
+10:17:42 < z_min: TRIGGERED
+10:17:42 > M119
+10:17:43 < ok
+10:17:43 > M105
+10:17:43 < ok T:26.36 /0.00 B:25.94 /0.00 @:0 B@:0
+10:17:43 < Reporting endstop status
+10:17:43 > M119
+10:17:43 < x_min: open
+10:17:43 < y_min: open
+10:17:43 < z_min: TRIGGERED
+10:17:44 > M105
+10:17:44 < ok
+10:17:44 < ok T:26.36 /0.00 B:25.97 /0.00 @:0 B@:0
+10:17:44 > M119
+10:17:45 < Reporting endstop status
+10:17:45 > M105
+10:17:45 < x_min: open
+10:17:45 < y_min: open
+10:17:45 < z_min: TRIGGERED
+10:17:45 > M119
+10:17:45 < ok
+10:17:45 < ok T:26.36 /0.00 B:25.91 /0.00 @:0 B@:0
+10:17:46 > M105
+10:17:46 < Reporting endstop status
+10:17:46 < x_min: open
+10:17:46 < y_min: open
+10:17:46 < z_min: TRIGGERED
+10:17:46 > M119
+10:17:47 > M105
+10:17:47 < ok
+10:17:47 < ok T:26.36 /0.00 B:25.94 /0.00 @:0 B@:0
+10:17:47 > M119
+10:17:47 < Reporting endstop status
+10:17:47 < x_min: open
+10:17:47 < y_min: open
+10:17:47 < z_min: TRIGGERED
+10:17:48 > M105
+10:17:48 < ok
+10:17:48 > M119
+10:17:48 < ok T:26.36 /0.00 B:25.94 /0.00 @:0 B@:0
+10:17:48 < echo:Unknown command: "9"
+10:17:48 < ok
+10:17:48 < ok T:26.36 /0.00 B:25.94 /0.00 @:0 B@:0
+10:17:48 < echo:Unknown command: "9"
+10:17:48 < ok
+10:17:48 < ok T:26.36 /0.00 B:25.94 /0.00 @:0 B@:0
+10:17:49 > M105
+10:17:49 < Reporting endstop status
+10:17:49 < x_min: open
+10:17:49 < y_min: open
+10:17:49 < z_min: TRIGGERED
+10:17:49 > M119
+10:17:50 < ok
+10:17:50 > M105
+10:17:50 < ok T:26.34 /0.00 B:25.94 /0.00 @:0 B@:0
+10:17:50 < Reporting endstop status
+10:17:50 > M119
+10:17:50 < x_min: open
+10:17:50 < y_min: open
+10:17:50 < z_min: TRIGGERED
+10:17:50 > M105
+10:17:51 < ok
+10:17:51 < ok T:26.36 /0.00 B:25.94 /0.00 @:0 B@:0
+10:17:51 > M119
+10:17:51 < Reporting endstop status
+10:17:51 > M105
+10:17:51 < x_min: open
+10:17:51 < y_min: open
+10:17:51 < z_min: TRIGGERED
+10:17:52 > M119
+10:17:52 < ok
+10:17:52 < ok T:26.36 /0.00 B:25.91 /0.00 @:0 B@:0
+10:17:52 > M105
+10:17:53 < Reporting endstop status
+10:17:53 < x_min: open
+10:17:53 < y_min: open
+10:17:53 < z_min: TRIGGERED
+10:17:53 > M119
+10:17:53 > M105
+10:17:54 < ok
+10:17:54 < ok T:26.36 /0.00 B:25.94 /0.00 @:0 B@:0
+10:17:54 > M119
+10:17:54 < Reporting endstop status
+10:17:54 < x_min: open
+10:17:54 < y_min: open
+10:17:54 < z_min: TRIGGERED
+10:17:54 > M105
+10:17:55 < ok
+10:17:55 > M119
+10:17:55 < ok T:26.36 /0.00 B:25.91 /0.00 @:0 B@:0
+10:17:55 < echo:Unknown command: "9"
+10:17:55 < ok
+10:17:55 < ok T:26.36 /0.00 B:25.91 /0.00 @:0 B@:0
+10:17:55 < echo:Unknown command: "9"
+10:17:55 < ok
+10:17:55 < echo:Unknown command: "5"
+10:17:55 < ok
+10:17:55 > M105
+10:17:56 < Reporting endstop status
+10:17:56 < x_min: open
+10:17:56 < y_min: open
+10:17:56 < z_min: TRIGGERED
+10:17:56 > M119
+10:17:56 < ok
+10:17:56 > M105
+10:17:56 < ok T:26.36 /0.00 B:25.91 /0.00 @:0 B@:0
+10:17:57 < Reporting endstop status
+10:17:57 > M119
+10:17:57 < x_min: open
+10:17:57 < y_min: open
+10:17:57 < z_min: TRIGGERED
+10:17:57 > M105
+10:17:58 < ok
+10:17:58 < ok T:26.34 /0.00 B:25.91 /0.00 @:0 B@:0
+10:17:58 > M119
+10:17:58 < Reporting endstop status
+10:17:58 > M105
+10:17:58 < x_min: open
+10:17:58 < y_min: open
+10:17:58 < z_min: TRIGGERED
+10:17:59 > M119
+10:17:59 < ok
+10:17:59 < ok T:26.34 /0.00 B:25.91 /0.00 @:0 B@:0
+10:17:59 > M105
+10:18:00 < Reporting endstop status
+10:18:00 < x_min: open
+10:18:00 < y_min: open
+10:18:00 < z_min: TRIGGERED
+10:18:00 > M119
+10:18:00 > M105
+10:18:00 < ok
+10:18:00 < ok T:26.34 /0.00 B:25.91 /0.00 @:0 B@:0
+10:18:01 > M119
+10:18:01 < Reporting endstop status
+10:18:01 < x_min: open
+10:18:01 < y_min: open
+10:18:01 < z_min: TRIGGERED
+10:18:01 > M105
+10:18:02 < ok
+10:18:02 > M119
+10:18:02 < ok T:26.36 /0.00 B:25.91 /0.00 @:0 B@:0
+10:18:02 < echo:Unknown command: "9"
+10:18:02 < ok
+10:18:02 < ok T:26.36 /0.00 B:25.91 /0.00 @:0 B@:0
+10:18:02 < echo:Unknown command: "9"
+10:18:02 < ok
+10:18:02 < echo:Unknown command: "5"
+10:18:02 < ok
+10:18:02 > M105
+10:18:02 < Reporting endstop status
+10:18:02 < x_min: open
+10:18:02 < y_min: open
+10:18:02 < z_min: TRIGGERED

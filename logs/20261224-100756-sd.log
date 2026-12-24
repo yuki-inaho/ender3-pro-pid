@@ -1,0 +1,20 @@
+10:07:56 # sd
+10:07:58 > M21
+10:07:58 < echo:SD card ok
+10:07:58 < ok
+10:08:01 > M20
+10:08:01 < Begin file list
+10:08:01 < VIAORC~1.GCO 69749
+10:08:01 < (masked).GCO 1981265
+10:08:01 < (masked).GCO 2374169
+10:08:01 < /TRASH-~1/FILES/200MMT~1.GCO 69749
+10:08:01 < (masked).GCO 12243376
+10:08:01 < (masked).GCO 14237871
+10:08:01 < (masked).GCO 3838058
+10:08:01 < /OLD/200MMT~1.GCO 69986
+10:08:01 < (masked).GCO 3192907
+10:08:01 < (masked).GCO 3192958
+10:08:01 < (masked).GCO 2921748
+10:08:01 < (masked).GCO 4173601
+10:08:01 < End file list
+10:08:01 < ok

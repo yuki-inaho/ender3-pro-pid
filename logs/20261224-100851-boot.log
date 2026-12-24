@@ -1,0 +1,17 @@
+10:08:51 # 接続
+10:09:45 < echo:Now fresh file: (masked).GCO
+10:09:45 < File opened: (masked).GCO Size: 1981265
+10:09:45 < File selected
+10:09:45 < E Max Feedrate limited to 50.00
+10:09:47 < echo:busy: processing
+10:09:49 < echo:busy: processing
+10:09:51 < echo:busy: processing
+10:09:53 < echo:busy: processing
+10:09:55 < echo:busy: processing
+10:09:57 < echo:busy: processing
+10:09:59 < echo:busy: processing
+10:10:01 < echo:busy: processing
+10:10:01 # 切断
+10:10:05 # 接続
+10:10:22 # 切断
+10:10:25 # 終了

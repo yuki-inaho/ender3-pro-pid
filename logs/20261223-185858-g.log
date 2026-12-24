@@ -1,0 +1,78 @@
+18:58:58 # g M501 M503 M105
+18:59:00 > M501
+18:59:00 < echo:V83 stored settings retrieved (699 bytes; crc 33376)
+18:59:00 > M105
+18:59:00 < echo:  G21    ; Units in mm (mm)
+18:59:00 < echo:  M149 C ; Units in Celsius
+18:59:00 < echo:; Filament settings: Disabled
+18:59:00 < echo:  M200 S0 D1.75
+18:59:00 < echo:; Steps per unit:
+18:59:00 < echo: M92 X80.00 Y80.00 Z400.00 E93.00
+18:59:00 < echo:; Maximum feedrates (units/s):
+18:59:00 < echo:  M203 X500.00 Y500.00 Z10.00 E50.00
+18:59:00 < echo:; Maximum Acceleration (units/s2):
+18:59:00 < echo:  M201 X500.00 Y500.00 Z100.00 E5000.00
+18:59:00 < echo:; Acceleration (units/s2): P<print_accel> R<retract_accel> T<travel_accel>
+18:59:00 < echo:  M204 P500.00 R1000.00 T500.00
+18:59:00 < echo:; Advanced: B<min_segment_time_us> S<min_feedrate> T<min_travel_feedrate> X<max_x_jerk> Y<max_y_jerk> Z<max_z_jerk> E<max_e_jerk>
+18:59:00 < echo:  M205 B20000.00 S0.00 T0.00 X8.00 Y8.00 Z0.40 E5.00
+18:59:00 < echo:; Home offset:
+18:59:00 < echo:  M206 X0.00 Y0.00 Z0.00
+18:59:00 < echo:; Auto Bed Leveling:
+18:59:00 < echo:  M420 S0
+18:59:00 < echo:; Material heatup parameters:
+18:59:00 < echo:  M145 S0 H200.00 B60.00 F255
+18:59:00 < echo:  M145 S1 H240.00 B70.00 F255
+18:59:00 < echo:; PID settings:
+18:59:00 < echo:  M301 P33.93 I4.07 D70.73
+18:59:00 < echo:  M304 P198.96 I38.80 D680.25
+18:59:00 < echo:; Power-Loss Recovery:
+18:59:00 < echo:  M413 S1
+18:59:00 < echo:; Z-Probe Offset (mm):
+18:59:00 < echo:  M851 X-43.00 Y-10.00 Z-0.95
+18:59:00 < echo:; Filament load/unload lengths:
+18:59:00 < echo:  M603 L0.00 U100.00
+18:59:00 < echo:; UI Language:
+18:59:00 < echo:  M414 S1
+18:59:00 < ok
+18:59:00 < ok T:26.28 /0.00 B:24.14 /0.00 @:0 B@:0
+18:59:00 > M503
+18:59:00 < echo:  G21    ; Units in mm (mm)
+18:59:00 < echo:  M149 C ; Units in Celsius
+18:59:00 < echo:; Filament settings: Disabled
+18:59:00 < echo:  M200 S0 D1.75
+18:59:00 < echo:; Steps per unit:
+18:59:00 < echo: M92 X80.00 Y80.00 Z400.00 E93.00
+18:59:00 < echo:; Maximum feedrates (units/s):
+18:59:00 < echo:  M203 X500.00 Y500.00 Z10.00 E50.00
+18:59:00 < echo:; Maximum Acceleration (units/s2):
+18:59:00 < echo:  M201 X500.00 Y500.00 Z100.00 E5000.00
+18:59:00 < echo:; Acceleration (units/s2): P<print_accel> R<retract_accel> T<travel_accel>
+18:59:00 < echo:  M204 P500.00 R1000.00 T500.00
+18:59:00 < echo:; Advanced: B<min_segment_time_us> S<min_feedrate> T<min_travel_feedrate> X<max_x_jerk> Y<max_y_jerk> Z<max_z_jerk> E<max_e_jerk>
+18:59:00 < echo:  M205 B20000.00 S0.00 T0.00 X8.00 Y8.00 Z0.40 E5.00
+18:59:00 < echo:; Home offset:
+18:59:00 < echo:  M206 X0.00 Y0.00 Z0.00
+18:59:00 < echo:; Auto Bed Leveling:
+18:59:00 < echo:  M420 S0
+18:59:00 < echo:; Material heatup parameters:
+18:59:00 < echo:  M145 S0 H200.00 B60.00 F255
+18:59:00 < echo:  M145 S1 H240.00 B70.00 F255
+18:59:00 < echo:; PID settings:
+18:59:00 < echo:  M301 P33.93 I4.07 D70.73
+18:59:01 < echo:  M304 P198.96 I38.80 D680.25
+18:59:01 < echo:; Power-Loss Recovery:
+18:59:01 < echo:  M413 S1
+18:59:01 < echo:; Z-Probe Offset (mm):
+18:59:01 < echo:  M851 X-43.00 Y-10.00 Z-0.95
+18:59:01 < echo:; Filament load/unload lengths:
+18:59:01 < echo:  M603 L0.00 U100.00
+18:59:01 < echo:; UI Language:
+18:59:01 < echo:  M414 S1
+18:59:01 < ok
+18:59:01 > M105
+18:59:01 < ok T:26.28 /0.00 B:24.22 /0.00 @:0 B@:0
+18:59:01 > M105
+18:59:01 < ok T:26.31 /0.00 B:24.26 /0.00 @:0 B@:0
+18:59:02 > M105
+18:59:02 < ok T:26.19 /0.00 B:24.18 /0.00 @:0 B@:0

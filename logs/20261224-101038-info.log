@@ -1,0 +1,10 @@
+10:10:38 # info
+10:10:38 < ��&������
+10:10:38 < �
+10:10:40 > M105
+10:10:40 < echo:busy: processing
+10:10:41 > M115
+10:10:42 < echo:busy: processing
+10:10:44 > M503
+10:10:44 < echo:busy: processing
+10:10:46 < echo:busy: processing

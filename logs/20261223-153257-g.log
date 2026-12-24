@@ -1,0 +1,15 @@
+15:32:57 # g G91 G1 Z20 F300 G90 M114 M105
+15:32:59 > G91
+15:32:59 < Error:!! STOP called because of BLTouch error - restart with M999
+15:32:59 !! 中止: 本体の警告: Error:!! STOP called because of BLTouch error - restart with M999
+15:32:59 > M108
+15:33:00 > M104 S0
+15:33:00 < X:148.00 Y:115.00 Z:24.35 E:31.40 Count X:11840 Y:9200 Z:10000
+15:33:00 < echo:Bed Leveling ON
+15:33:00 < echo:Bed Leveling ON
+15:33:00 < ok
+15:33:00 < ok
+15:33:00 < ok
+15:33:00 < ok
+15:33:00 < ok
+15:33:00 < ok
